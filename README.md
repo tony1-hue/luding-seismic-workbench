@@ -1,5 +1,7 @@
 # 泸定震相迁移 × 地震属性分析工作台
 
+**仓库地址（公开）**：https://github.com/tony1-hue/luding-seismic-workbench
+
 PhaseNet / EQTransformer 震相迁移训练与验收 + **11 种地震属性交互分析** 的本地研究工作台（Python 标准库 HTTP 服务 + 原生 Canvas 前端，无第三方前端依赖）。
 
 - **版本**：2.3.0（`server.py`）；属性算法 `attr-1.2.0`；合成实验 `synthetic-v3`
