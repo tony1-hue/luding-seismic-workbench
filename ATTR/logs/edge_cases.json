@@ -1,0 +1,125 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "name": "short frame complex (40<64) -> failed with reason",
+   "ok": true,
+   "info": "帧长 40 < 64 点，无法做 Hilbert"
+  },
+  {
+   "name": "short frame spectrum (10<16) -> failed with reason",
+   "ok": true,
+   "info": "帧长 10 < 16 点，无法计算频谱"
+  },
+  {
+   "name": "short frame autocorr (30<64) -> failed with reason",
+   "ok": true,
+   "info": "帧长 30 < 64 点，无法计算自相关"
+  },
+  {
+   "name": "short frame snr -> insufficient (windows not both inside)",
+   "ok": true,
+   "info": "定义：SNR = 20·log10(RMS信号 / RMS噪声)，两窗分别按各自实际样本数求 RMS；功率比 = (RMSs/RMSn)²。"
+  },
+  {
+   "name": "zero-energy channel autocorr -> insufficient with reason",
+   "ok": true,
+   "info": "常量道/零能量：自相关无有效波动（未计算 R(τ)）。"
+  },
+  {
+   "name": "zero-energy channel amplitude rms=0, peak=0 (not fabricated)",
+   "ok": true,
+   "info": "0.0"
+  },
+  {
+   "name": "zero-energy channel complex -> insufficient or 0 valid (no NaN JSON)",
+   "ok": true,
+   "info": "ok"
+  },
+  {
+   "name": "JSON has no NaN/Infinity",
+   "ok": true,
+   "info": ""
+  },
+  {
+   "name": "background list non-empty for no-label tests",
+   "ok": true,
+   "info": "182"
+  },
+  {
+   "name": "no P label (background) -> insufficient with reason",
+   "ok": true,
+   "info": "当前帧未给出有效 SNR：无 P 相参考到时"
+  },
+  {
+   "name": "even/odd window lengths both ok; df differs (fs/n)",
+   "ok": true,
+   "info": "{'even': 0.7812, 'odd': 0.7874}"
+  },
+  {
+   "name": "STFT odd window (33) accepted & df=fs/nfft",
+   "ok": true,
+   "info": "ok"
+  },
+  {
+   "name": "invalid param nan rejected (invalid)",
+   "ok": true,
+   "info": "max_lag_s=nan 超出范围 [0.05, 2.0]"
+  },
+  {
+   "name": "invalid param inf rejected (invalid)",
+   "ok": true,
+   "info": "max_lag_s=inf 超出范围 [0.05, 2.0]"
+  },
+  {
+   "name": "invalid param -1 rejected (invalid)",
+   "ok": true,
+   "info": "max_lag_s=-1.0 超出范围 [0.05, 2.0]"
+  },
+  {
+   "name": "invalid param 999 rejected (invalid)",
+   "ok": true,
+   "info": "max_lag_s=999.0 超出范围 [0.05, 2.0]"
+  },
+  {
+   "name": "real coherence -> insufficient (no spatial geometry)",
+   "ok": true,
+   "info": "真实单台三分量窗不具备本方法所需条件（缺有空间几何且已对齐的三维道集（当前为单台 ZNE 记录））。"
+  },
+  {
+   "name": "real deconv -> insufficient (no approved wavelet)",
+   "ok": true,
+   "info": "真实数据缺已核准子波（未登记子波文件）：仅提供 STFT。"
+  },
+  {
+   "name": "real AVO -> insufficient (no angle gather)",
+   "ok": true,
+   "info": "真实单台三分量窗不具备本方法所需条件（缺保幅叠前角度道集（当前为三分量台站数据））。"
+  },
+  {
+   "name": "matching dataId/dataVersion/algorithmVersion accepted",
+   "ok": true,
+   "info": "ok"
+  },
+  {
+   "name": "mismatched dataVersion -> stale",
+   "ok": true,
+   "info": "dataVersion 不匹配：请求 deadbeef / 当前 1fa2e0f5feaa4457（请重新计算）"
+  },
+  {
+   "name": "mismatched algorithmVersion -> stale",
+   "ok": true,
+   "info": "algorithmVersion 不匹配：请求 attr-0.1.0 / 当前 attr-1.2.0（请重新计算）"
+  },
+  {
+   "name": "width>length frame -> single clipped frame [0,60)",
+   "ok": true,
+   "info": "[(0, 60)]"
+  },
+  {
+   "name": "invalid frame range rejected",
+   "ok": true,
+   "info": ""
+  }
+ ]
+}

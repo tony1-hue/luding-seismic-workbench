@@ -1,0 +1,42 @@
+{
+  "name": "attenuation",
+  "method": "attenuation",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n_valid": 26,
+    "n_excluded": 0,
+    "n_total": 26,
+    "band": [
+      5.0,
+      30.0
+    ],
+    "slope": -0.019635,
+    "intercept": 0.0,
+    "r2": 1.0,
+    "q": 80.0,
+    "q_raw": 80.0,
+    "delta_t": 0.5,
+    "r2_min": 0.8,
+    "units": "Q 无量纲; slope (1/Hz)"
+  },
+  "notes": [
+    "模型：ln(A远/A近) = c − πΔt·f/Q  ⇒  Q = −πΔt / slope。Δt=0.50 s，R²=1.0000（门槛 0.8）。",
+    "R² 只是拟合质量筛选规则，不能单凭拟合分数确认地层吸收性质。",
+    "有效频点 26；剔除 0 点（窗外/非正值）。"
+  ],
+  "quality": {
+    "q_valid": true
+  },
+  "frames": {
+    "mode": "single",
+    "width": 600,
+    "step": 600,
+    "total": 1,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

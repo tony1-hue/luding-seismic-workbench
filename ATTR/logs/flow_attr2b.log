@@ -1,0 +1,56 @@
+{
+ "logs": [
+  {
+   "name": "badges",
+   "ok": true,
+   "note": "1 自相关分析 真实可用 | 2 傅里叶谱与功率谱 真实可用 | 3 振幅特征 真实可用 | 4 复地震道分析 真实可用 | 5 信噪比分析 真实可用 | 6 相对分辨率分析 真实可用 | 7 自回归分析 真实可用 | 8 地层平均吸收衰减 真实缺条件 | 9 相干体分析 真实缺条件 | 10 AVO 分析 真实缺条件 | 11 变换与反演 真实可用"
+  },
+  {
+   "name": "search-cn",
+   "ok": true,
+   "note": "{\"r\":{\"total\":5,\"cond\":{\"limit\":30,\"max_db\":5,\"verdict\":\"miss\",\"channel\":\"Z\",\"phase\":\"P\"},\"first\":{\"row\":2434,\"db\":-3.391,\"station\":\"JLO\"},\"notes\":[\"max_db=5（来自“低于 5 dB”）\",\"漏拾 → verdict=miss\",\"通道 → Z\",\"phase=P\"]},\"after\":{\"row\":2434,\"st\":\"ok\",\"ch\":\"Z\",\"pair\":0"
+  },
+  {
+   "name": "search-bg-over",
+   "ok": true,
+   "note": "{\"total\":6,\"rows\":[4180,4202,4979,5228,5229,5501]}"
+  },
+  {
+   "name": "search-empty",
+   "ok": true,
+   "note": "{\"total\":6,\"html\":\"命中 6 / 索引 650（缺通道 0）· 显示 6 条 · 条件：超阈 → verdict=bg_over；通道 → Z\\n4180 XJI 背景窗\\nZ 分量 \"}"
+  },
+  {
+   "name": "wave-click-window",
+   "ok": false,
+   "note": "page.mouse.dblclick is not a function"
+  },
+  {
+   "name": "snr-manual-synthetic",
+   "ok": true,
+   "note": "{\"mode\":\"manual\",\"db\":-4.3238,\"st\":\"ok\",\"w\":[300,400],\"nw\":[100,200]}"
+  },
+  {
+   "name": "coherence-click",
+   "ok": true,
+   "note": "{\"before\":{\"il\":4,\"xl\":4,\"coh\":1},\"g\":true,\"after\":{\"il\":5,\"xl\":5,\"coh\":1,\"slice\":240}}"
+  },
+  {
+   "name": "stft-click",
+   "ok": true,
+   "note": "{\"before\":{\"tsel\":0.5,\"t\":4.96},\"g\":true,\"after\":{\"tsel\":0,\"t\":4.64}}"
+  },
+  {
+   "name": "deconv-synth-peaks",
+   "ok": true,
+   "note": "{\"r\":{\"st\":\"ok\",\"frame\":[400,600],\"frames\":9,\"peaks\":[{\"sample\":400,\"index_in_frame\":0,\"value\":-0.28304},{\"sample\":401,\"index_in_frame\":1,\"value\":-0.2543},{\"sample\":403,\"index_in_frame\":3,\"value\":0.15419}],\"recon\":0.082513,\"panels\":[\"recon\",\"refl\",\"resid\",\"wav"
+  },
+  {
+   "name": "sizes",
+   "ok": true,
+   "note": "{\"m1280\":{\"iw\":1280,\"docW\":1280,\"rightVisible\":true},\"m1920\":{\"iw\":1920,\"docW\":1920}}"
+  }
+ ],
+ "errs": []
+}
+[4 "seismic-attr" ready: p1 "泸定 · 震相工作台"]

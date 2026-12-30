@@ -1,0 +1,42 @@
+{
+  "name": "coherence",
+  "method": "coherence",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "grid": "9×9×600 合成（已知错位界面 inline 4–5，t≥350，+5 点；3×3 邻域可见）",
+    "width": 21,
+    "il": 5,
+    "xl": 5,
+    "slice_index": 0,
+    "center_sample": 299.5,
+    "coh_center": 1.0,
+    "coh_mean": 1.0,
+    "coh_min": 1.0,
+    "coh_max": 1.0,
+    "nan_ratio": 0.0,
+    "n_time": 580,
+    "center_grid": [
+      5,
+      5
+    ],
+    "coh_zone_centers": "il∈{2,3,7,8} 相干≈1；il∈{4,5,6}（邻域跨错位行 4–5）、t≥350 相干下降",
+    "channels_note": "空间邻道为三维网格，不是 ZNE 或独立事件"
+  },
+  "notes": [
+    "3×3 邻域 semblance；输出时间对应窗口中心（奇数窗 21 点 → 中心 10 点）。",
+    "零能量给空白（NaN→null）；9×9 合成体中 inline 行 4–5、t≥350 存在 +5 点已知错位界面：中心 il∈{4,5,6} 的 3×3 邻域跨越该界面，相干应<1；il∈{2,3,7,8} 应为 1。空间中心取原网格 1-based 行/列 2–8。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 21,
+    "step": 5,
+    "total": 117,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

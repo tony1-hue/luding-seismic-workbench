@@ -1,0 +1,38 @@
+{
+  "name": "spectrum",
+  "method": "spectrum",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "window": "hann",
+    "dominant_hz": 12.3333,
+    "peak_amp": 0.024988,
+    "band_lo": 2.0,
+    "band_hi": 20.0,
+    "band_amp_energy": 0.024394,
+    "band_psd_power": 0.007428,
+    "psd_integral": 0.007827,
+    "df_spec_hz": 0.1667,
+    "df_welch_hz": 0.7812,
+    "df_fft_hz": 0.1953,
+    "nyquist_hz": 50.0,
+    "band_energy": 0.007428
+  },
+  "notes": [
+    "幅值谱为单边谱：除 DC 与 Nyquist 外 ×2，并除以窗系数之和（相干增益校正）。",
+    "零填充只加密频率网格（Δf_fft=0.1953 Hz）；真实分辨率由分段长度决定（Δf_welch=0.7812 Hz）。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 200,
+    "step": 50,
+    "total": 9,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

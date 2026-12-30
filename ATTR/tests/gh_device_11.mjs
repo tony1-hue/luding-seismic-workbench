@@ -1,0 +1,10 @@
+const fs = await import("node:fs/promises");
+const task = await useTaskSpace("gh-upload");
+const page = task.page("p1");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const bb = await page.evaluate(() => { const b = [...document.querySelectorAll('button, input[type="submit"]')].find(x => /authorize github/i.test((x.innerText || x.value || '').trim())); if (!b) return null; const r = b.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; });
+console.log('btn', JSON.stringify(bb));
+if (bb) await page.mouse.click(bb.x, bb.y);
+await sleep(3000);
+const n = await page.evaluate(() => ({ url: location.href, h1: (document.querySelector('h1') || {}).innerText || '', body: document.body.innerText.slice(0, 400) }));
+console.log('after', JSON.stringify(n).slice(0, 600));

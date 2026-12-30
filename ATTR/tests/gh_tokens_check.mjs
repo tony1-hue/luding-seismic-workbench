@@ -1,0 +1,10 @@
+const task = await useTaskSpace("gh-upload");
+const page = task.page("p1");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+await page.goto("https://github.com/settings/tokens/new?scopes=repo&description=seismic-workbench-upload");
+await sleep(2500);
+const r = await page.evaluate(() => ({ url: location.href, title: document.title, h1: (document.querySelector('h1') || {}).innerText || '', body: document.body.innerText.slice(0, 600), hasForm: !!document.querySelector('form'), inputs: [...document.querySelectorAll('input')].map(i => ({name: i.name, type: i.type, id: i.id})).slice(0, 20) }));
+console.log(JSON.stringify(r).slice(0, 1400));
+const shot = await page.cdp("Page.captureScreenshot", { format: "png" });
+const fs = await import("node:fs/promises");
+await fs.writeFile("F:/dsh-lab/workspace/outputs/seismic-transfer/ATTR/shots/_gh/gh_tokens_new.png", Buffer.from(shot.data, "base64"));

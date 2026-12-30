@@ -1,0 +1,35 @@
+{
+  "name": "autocorr",
+  "method": "autocorr",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "energy": 3.4291,
+    "ac0": 1.0,
+    "half_lag_s": 0.01248,
+    "fwhm_s": 0.02496,
+    "sidelobe": {
+      "lag_s": 0.08,
+      "value": 0.10969
+    },
+    "max_lag_used_s": 1.0,
+    "detrend": true
+  },
+  "notes": [
+    "归一化：R(0)=1（能量归一化）。最大显示延迟只裁图，不改变相关计算。",
+    "当前帧 [0, 600) 共 600 点。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 200,
+    "step": 50,
+    "total": 9,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "transform_deconv",
+  "method": "transform",
+  "start": 0,
+  "end": 600,
+  "params": {
+    "sub": "deconv"
+  },
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "sub": "deconv",
+    "reg": 0.01,
+    "reg_abs": 0.11965118,
+    "wavelet_len": 81,
+    "recon_err_rms": 0.10597,
+    "peaks": [
+      {
+        "sample": 200,
+        "index_in_frame": 200,
+        "value": 0.47051
+      },
+      {
+        "sample": 400,
+        "index_in_frame": 400,
+        "value": -0.2822
+      },
+      {
+        "sample": 201,
+        "index_in_frame": 201,
+        "value": 0.25877
+      },
+      {
+        "sample": 199,
+        "index_in_frame": 199,
+        "value": 0.25478
+      },
+      {
+        "sample": 399,
+        "index_in_frame": 399,
+        "value": -0.15419
+      }
+    ],
+    "edge_note": "FFT 线性卷积（补零到 n+len(w)-1，roll 校正零点）；边缘 40 点受边界影响"
+  },
+  "notes": [
+    "正则项 = reg(0.01) × max|W|²。线性卷积 + 零点居中回卷，避免循环绕回假峰。",
+    "首强峰位置 200（帧内）/ 200（窗内）。缺少井震标定与独立验证，不做储层参数预测。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "single",
+    "width": 600,
+    "step": 600,
+    "total": 1,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

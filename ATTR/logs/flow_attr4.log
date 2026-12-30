@@ -1,0 +1,36 @@
+{
+ "logs": [
+  {
+   "name": "real-methods",
+   "ok": true,
+   "note": "{\"autocorr\":{\"st\":\"ok\",\"panels\":2,\"frame\":[1850,2050],\"f\":\"38/117\",\"m\":0.35801},\"spectrum\":{\"st\":\"ok\",\"panels\":2,\"frame\":[1850,2050],\"f\":\"38/117\"},\"amplitude\":{\"st\":\"ok\",\"panels\":3,\"frame\":[1850,2050],\"f\":\"38/117\"},\"complex\":{\"st\":\"ok\",\"panels\":3,\"frame\":[1850,2050],\"f\":\"38/117\"}"
+  },
+  {
+   "name": "snr-real-window-placement",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"db\":6.3759,\"sig\":[2000,2100],\"noise\":[1880,1980],\"frame\":[1700,2100],\"phase\":\"P\"}"
+  },
+  {
+   "name": "synth-snr",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"db\":29.0567,\"frame\":[0,400]}"
+  },
+  {
+   "name": "synth-deconv",
+   "ok": true,
+   "note": "{\"stft\":{\"st\":\"ok\",\"frame\":[0,400],\"cols\":9,\"df\":0.3906},\"r\":{\"st\":\"ok\",\"frame\":[0,600],\"frames\":1,\"peaks\":[[200,0.47051],[400,-0.2822],[201,0.25877],[199,0.25478],[399,-0.15419]],\"p200\":{\"sample\":200,\"index_in_frame\":200,\"value\":0.47051},\"p400\":{\"sample\":400,\"index_in_frame\":400"
+  },
+  {
+   "name": "synth-11-status",
+   "ok": true,
+   "note": "{\"autocorr\":\"ok:2@1/9\",\"spectrum\":\"ok:2@1/9\",\"amplitude\":\"ok:3@1/9\",\"complex\":\"ok:3@1/9\",\"snr\":\"ok:1@1/5\",\"resolution\":\"ok:2@1/9\",\"ar\":\"ok:4@1/7\",\"attenuation\":\"ok:2@1/1\",\"coherence\":\"ok:3@63/117\",\"avo\":\"ok:2@1/1\"}"
+  },
+  {
+   "name": "export-png",
+   "ok": true,
+   "note": "attr_complex_row93_Z_f38.png"
+  }
+ ],
+ "errs": []
+}
+[4 "seismic-attr" ready: p1 "泸定 · 震相工作台"]

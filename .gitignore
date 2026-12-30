@@ -1,0 +1,32 @@
+# 数据与派生（不随仓库分发）
+web/data/windows/
+web/data/imports/
+web/data/samples.json
+web/data/thresholds.json
+web/data/features_*.json
+web/data/imported_models.json
+ATTR/store/dev_windows.npz
+ATTR/store/index.jsonl
+ATTR/store/index_meta.json
+ATTR/store/backup_demo_inputs_v*.npz
+ATTR/cache/
+ATTR/cache_selftest/
+ATTR/state/
+ATTR/backup_before/
+V2/
+V2_续作/
+data/
+exports/
+screenshots/
+work/
+# 临时/缓存/凭据
+__pycache__/
+*.pyc
+*.tmp
+ATTR/shots/_raw/
+ATTR/shots/_gif/
+ATTR/tests/__pycache__/
+*.pt
+*.pth
+*.ckpt
+.credentials*

@@ -1,0 +1,121 @@
+{
+ "logs": [
+  {
+   "name": "real-autocorr",
+   "ok": true,
+   "note": "ok line:seg,line:ac f=38/117 [1850,2050)"
+  },
+  {
+   "name": "real-spectrum",
+   "ok": true,
+   "note": "ok line:amp,line:psd f=38/117 [1850,2050)"
+  },
+  {
+   "name": "real-amplitude",
+   "ok": true,
+   "note": "ok line:rms,line:p2p,bars:hist f=38/117 [1850,2050)"
+  },
+  {
+   "name": "real-complex",
+   "ok": true,
+   "note": "ok line:env,line:phase,line:inst f=38/117 [1850,2050)"
+  },
+  {
+   "name": "real-snr",
+   "ok": true,
+   "note": "ok line:snr_curve f=35/113 [1700,2100)"
+  },
+  {
+   "name": "real-resolution",
+   "ok": true,
+   "note": "ok line:lobe,line:seg f=38/117 [1850,2050)"
+  },
+  {
+   "name": "real-ar",
+   "ok": true,
+   "note": "ok line:pred,line:resid,bars:coef,scatter:poles f=36/115 [1750,2050)"
+  },
+  {
+   "name": "real-transform",
+   "ok": true,
+   "note": "ok heat:stft,line:spec f=34/113 [1650,2050)"
+  },
+  {
+   "name": "ref-compare",
+   "ok": true,
+   "note": "{\"cur\":[1900,2100],\"ref\":[1850,2050],\"refRes\":\"ok\",\"curValid\":0.96,\"refValid\":0.96,\"curMed\":0.4563,\"refMed\":0.4049}"
+  },
+  {
+   "name": "search",
+   "ok": true,
+   "note": "{\"total\":5,\"cond\":{\"limit\":30,\"max_db\":5,\"verdict\":\"miss\",\"channel\":\"Z\",\"phase\":\"P\"},\"rows\":[2434,3466,105,174,916]}"
+  },
+  {
+   "name": "synth-autocorr",
+   "ok": true,
+   "note": "ok 2 f=1/9"
+  },
+  {
+   "name": "synth-spectrum",
+   "ok": true,
+   "note": "ok 2 f=1/9"
+  },
+  {
+   "name": "synth-amplitude",
+   "ok": true,
+   "note": "ok 3 f=1/9"
+  },
+  {
+   "name": "synth-complex",
+   "ok": true,
+   "note": "ok 3 f=1/9"
+  },
+  {
+   "name": "synth-snr",
+   "ok": true,
+   "note": "ok 1 f=1/5"
+  },
+  {
+   "name": "synth-resolution",
+   "ok": true,
+   "note": "ok 2 f=1/9"
+  },
+  {
+   "name": "synth-ar",
+   "ok": true,
+   "note": "ok 4 f=1/7"
+  },
+  {
+   "name": "synth-attenuation",
+   "ok": true,
+   "note": "Q=80.2387 R2=1"
+  },
+  {
+   "name": "synth-coherence",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"il\":5,\"xl\":5,\"coh\":0.5967,\"slice\":380,\"f\":75}"
+  },
+  {
+   "name": "synth-avo",
+   "ok": true,
+   "note": "A=0.2 B=-0.1"
+  },
+  {
+   "name": "synth-transform",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"frame\":[0,600],\"p200\":true,\"p400\":true}"
+  },
+  {
+   "name": "1280",
+   "ok": true,
+   "note": "{\"rightShown\":false,\"docW\":1280,\"iw\":1280}"
+  },
+  {
+   "name": "1920",
+   "ok": true,
+   "note": "{\"docW\":1920,\"iw\":1920}"
+  }
+ ],
+ "errs": []
+}
+[5 "seismic-attr2" ready: p1 "泸定 · 震相工作台"]

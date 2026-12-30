@@ -1,0 +1,5 @@
+请在当前工作台（http://127.0.0.1:8787，只读属性接口 /api/attr/*）上完成：检索泸定开发集「Z 分量、P 相、SNR<5 dB、漏拾」窗（候选权重、阈值 0.30、容差 50 点，用 /api/attr/search），选一个有效样本，然后：
+1) 用 /api/attr/scan 对比信号窗长 sig_s=0.5、1.0、2.0 s（phase=P、noise_s=1.0、gap_s=0.2、mode=auto；帧须同时包含噪声窗与信号窗，若默认帧不足请换合适的 4 s 帧并在结果中给出所用帧），给出每次结果的 status、sig_window、noise_window、保护间隔、rms_signal、rms_noise、power_ratio、snr_db；
+2) 说明 S 相前置噪声窗可能含 P 尾波的风险以及 contaminated 字段如何判断（可再用 phase=S 调一次 /api/attr/compute 验证并引用结果）；
+3) 给出该样本在页面上的可恢复深链（http://127.0.0.1:8787/#attr=<URL 编码 JSON>，含 method=snr、当前参数与帧；字段格式见技能说明）。
+只引用接口返回数据；不启动训练、不改阈值/权重/标签。

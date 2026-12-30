@@ -1,0 +1,40 @@
+written
+REAL autocorr ok {"energy": 134820902.72, "ac0": 1.0, "half_lag_s": 0.35801, "fwhm_s": 0.71602}
+REAL spectrum ok {"dominant_hz": 0.5, "peak_amp": 772.900472, "df_welch_hz": 0.7812}
+REAL amplitude ok {"rms": 821.03868, "peak_abs": 1545.08, "energy": 134820902.72}
+REAL complex ok {"valid_ratio": 0.96, "median_inst_hz": 0.4049}
+REAL snr ok {"snr_db": 6.3759, "sig_window": [2000, 2100], "noise_window": [1880, 1980], "rms_signal": 1451.754525, "rms_noise": 696.782714}
+REAL resolution ok {"half_lag_s": 0.35801, "fwhm_s": 0.71602}
+REAL ar ok {"order": 8, "fit_resid_rms": 10.683931, "val_resid_rms": 21.797248, "max_pole": 0.9942}
+REAL transform ok {"win_samples": 128, "df_hz": 0.3906, "n_time": 9, "dominant_hz": 0.0}
+REAL attenuation insufficient {}
+REAL coherence insufficient {}
+REAL avo insufficient {}
+REAL deconv insufficient {}
+SYN autocorr ok {"ac0": 1.0, "half_lag_s": 0.01248, "fwhm_s": 0.02496, "energy": 3.4291}
+SYN spectrum ok {"dominant_hz": 12.3333}
+SYN amplitude ok {"rms": 0.075599, "peak_to_peak": 1.602586, "energy": 3.4291}
+SYN complex ok {"valid_ratio": 0.0467, "median_inst_hz": 10.6655}
+SYN snr ok {"snr_db": 29.0567}
+SYN resolution ok {"half_lag_s": 0.01248, "fwhm_s": 0.02496}
+SYN ar ok {"order": 8, "fit_resid_rms": 0.023531, "val_resid_rms": 0.015631, "max_pole": 0.91128}
+SYN attenuation ok {"q": 80.2387, "r2": 1.0, "n_valid": 51, "intercept": -0.000759}
+SYN coherence ok {"coh_center": 1.0, "coh_mean": 1.0}
+SYN avo ok {"intercept": 0.2, "gradient": -0.1, "n_used": 7}
+SYN stft ok {"status": "ok", "dominant_hz": 12.5, "n_time": 15, "df_hz": 0.3906}
+SYN deconv ok {"status": "ok", "frame": [0, 600], "peaks": [{"sample": 200, "index_in_frame": 200, "value": 0.47051}, {"sample": 400, "index_in_frame": 400, "value": -0.2822}], "recon_err_rms": 0.10597}
+SYN coherence_il5 None {"coh_center": 0.1891, "center_sample": 390.0}
+SYN coherence_il3 None {"coh_center": 1.0}
+PARAM autocorr.max_lag_s ok -> ok base {"half_lag_s": 0.35801, "fwhm_s": 0.71602, "ac0": 1.0} chg {"half_lag_s": 0.35801, "fwhm_s": 0.71602, "ac0": 1.0}
+PARAM spectrum.window ok -> ok base {"dominant_hz": 0.5, "peak_amp": 772.900472, "df_welch_hz": 0.7812} chg {"dominant_hz": 0.5, "peak_amp": 976.061615, "df_welch_hz": 0.7812}
+PARAM amplitude.win_s ok -> ok base {"rms": 821.03868, "peak_abs": 1545.08, "energy": 134820902.72, "peak_to_peak": 2741.0} chg {"rms": 821.03868, "peak_abs": 1545.08, "energy": 134820902.72, "peak_to_peak": 2741.0}
+PARAM complex.mask_thr ok -> ok base {"valid_ratio": 0.96, "valid_samples": 192, "median_inst_hz": 0.4049, "inst_out_of_band": 8} chg {"valid_ratio": 0.49, "valid_samples": 98, "median_inst_hz": 0.501, "inst_out_of_band": 8}
+PARAM snr.sig_s ok -> ok base {"snr_db": 6.3759, "rms_signal": 1451.754525, "rms_noise": 696.782714, "sig_window": [2000, 2100]} chg {"snr_db": 6.9456, "rms_signal": 1550.167204, "rms_noise": 696.782714, "sig_window": [2000, 2050]}
+PARAM snr.phase_S insufficient -> ok base {"snr_db": null, "phase": "P", "contaminated": false, "sig_window": [2000, 2100]} chg {"snr_db": 4.1919, "phase": "S", "contaminated": false, "sig_window": [3145, 3245]}
+PARAM resolution.frac ok -> ok base {"half_lag_s": 0.35801, "fwhm_s": 0.71602, "frac": 0.5} chg {"half_lag_s": 0.4822, "fwhm_s": 0.9644, "frac": 0.3}
+PARAM ar.order ok -> ok base {"order": 8, "fit_resid_rms": 10.683931, "val_resid_rms": 21.797248, "max_pole": 0.9942, "rank": 8} chg {"order": 12, "fit_resid_rms": 9.33979, "val_resid_rms": 21.246829, "max_pole": 0.99145, "rank": 12}
+PARAM coherence.width ok -> ok base {"coh_center": 0.1891, "width": 21, "n_time": 580} chg {"coh_center": 0.4095, "width": 31, "n_time": 570}
+PARAM avo.exclude ok -> ok base {"intercept": 0.2, "gradient": -0.1, "n_used": 7, "excluded": []} chg {"intercept": 0.2, "gradient": -0.1, "n_used": 6, "excluded": [15.0]}
+PARAM attenuation.band_hi ok -> ok base {"q": 80.2387, "r2": 1.0, "n_valid": 51, "band": [5.0, 30.0]} chg {"q": 80.3088, "r2": 1.0, "n_valid": 31, "band": [5.0, 20.0]}
+PARAM stft.win ok -> ok base {"win_samples": 128, "df_hz": 0.3906, "n_time": 9, "dominant_hz": 12.109} chg {"win_samples": 64, "df_hz": 0.3906, "n_time": 11, "dominant_hz": 12.109}
+PARAM deconv.reg ok -> ok base {"reg": 0.01, "recon_err_rms": 0.10597} chg {"reg": 0.001, "recon_err_rms": 0.106974}

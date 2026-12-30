@@ -1,0 +1,39 @@
+{
+ "version": "2.3.0",
+ "builtAt": "2026-12-30 21:13:49",
+ "parent": "2.2.0 (ATTR 第一轮)；2.1.0 (V2_续作)",
+ "features": [
+  "地震属性页（11 方法·多帧·锁定参考帧·参数扫描·对比/差值/并排·检索·导出）",
+  "属性 API：/api/attr/meta|windows|compute|scan|search|csv（全分辨率 CSV）",
+  "v2.3：URL 深链状态恢复(#attr=)+复制链接；主图悬停读数与图例显隐；固定坐标；通道对比；SNR 拖动色带；自定义帧宽/步长；扫描按序播放；AVO 摆动道集+角度范围；衰减近远道波形(理论/波形取谱)；深链自动打开",
+  "Agent SKILL/persona 增加地震属性能力；隔离 profile 同步"
+ ],
+ "algorithmVersion": "attr-1.2.0",
+ "syntheticVersion": "synthetic-v3",
+ "dataVersion": {
+  "devMirrorSha": "1fa2e0f5feaa4457",
+  "sourceSha256": "1a140b782494da576fba5bfa8fbe906b041df6c743fdc8dc8c0b8ce9efceaaa7",
+  "syntheticSha": "6442ceea5d0a5a75"
+ },
+ "files": {
+  "server.py": "948c4ae9d02ccbff",
+  "web/index.html": "08fed2db45a58d2d",
+  "web/app.js": "c8478126add7f094",
+  "web/app_v3.js": "227e461c52432e67",
+  "web/app_attr.js": "19b5373a52467345",
+  "web/style.css": "bea3c22014bd10a2",
+  "scripts/attributes/attributes.py": "4b2afc071f5eb8c6",
+  "scripts/attributes/verify.py": "45b900b384d89f95",
+  "scripts/attributes/attr_engine.py": "59f1e49019adb2e1",
+  "scripts/attributes/attr_api.py": "c82c1f21f1d93fe8",
+  "scripts/attributes/make_demo_inputs.py": "374676b1b62b0628",
+  "scripts/attributes/prepare_dev.py": "cd66d51653910a1c",
+  "agent/seismic-transfer-preset/cordis.patch.yml": "0ab4858ef91415c8",
+  "agent/seismic-transfer-preset/skills/seismic-transfer/SKILL.md": "e3e646ad9d496bb1",
+  "ATTR/store/index.jsonl": "d46f755ba3af538d",
+  "ATTR/store/demo_inputs.npz": "6442ceea5d0a5a75",
+  "ATTR/store/dev_windows.npz": "1fa2e0f5feaa4457",
+  "ATTR/version.json": "self"
+ },
+ "rollback": "ATTR/backup_before/ 与 V2_续作/backup_v2/；server.py 版本号可在 VERSION 常量回退"
+}

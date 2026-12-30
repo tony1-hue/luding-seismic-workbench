@@ -1,0 +1,14 @@
+scan 50 / 650 0.4 s
+scan 100 / 650 0.7 s
+scan 150 / 650 1.0 s
+scan 200 / 650 1.4 s
+scan 250 / 650 1.8 s
+scan 300 / 650 2.1 s
+scan 350 / 650 2.5 s
+scan 400 / 650 2.8 s
+scan 450 / 650 3.1 s
+scan 500 / 650 3.5 s
+scan 550 / 650 3.9 s
+scan 600 / 650 4.2 s
+scan 650 / 650 4.6 s
+{"builtAt": "2026-12-30 16:22:39", "n": 650, "failed": 1, "seconds": 4.6, "devSha": "1fa2e0f5feaa4457", "algo": "attr-1.0.0", "sources": {"dataset": "official_clean_days.npz dev 650 windows", "channels": "Z,N,E", "trace": "scripts/attributes/attributes.py trace()（默认参数）"}}

@@ -1,0 +1,51 @@
+{
+  "name": "snr",
+  "method": "snr",
+  "start": 0,
+  "end": 400,
+  "params": {
+    "phase": "P"
+  },
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "frame": [
+      0,
+      400
+    ],
+    "phase": "P",
+    "sig_s": 1.0,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "snr_db": 29.0567,
+    "mode": "auto",
+    "contaminated": false,
+    "sig_window": [
+      200,
+      300
+    ],
+    "noise_window": [
+      80,
+      180
+    ],
+    "rms_signal": 0.132919,
+    "rms_noise": 0.004685
+  },
+  "notes": [
+    "定义：SNR = 20·log10(RMS信号 / RMS噪声)，两窗分别按各自实际样本数求 RMS。",
+    "信号窗=[到时, 到时+1.00 s)，噪声窗=[到时-0.20 s-1.00 s, 到时-0.20 s)。"
+  ],
+  "quality": {
+    "status": "ok",
+    "contaminated": false
+  },
+  "frames": {
+    "mode": "time",
+    "width": 400,
+    "step": 50,
+    "total": 5,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

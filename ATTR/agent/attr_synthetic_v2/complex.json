@@ -1,0 +1,38 @@
+{
+  "name": "complex",
+  "method": "complex",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "valid_samples": 28,
+    "valid_ratio": 0.0467,
+    "masked_samples": 572,
+    "mask_thr": 0.05,
+    "edge_samples": 12,
+    "edge_frac": 0.02,
+    "median_inst_hz": 10.6655,
+    "inst_out_of_band": 0,
+    "smooth_s": 0.05,
+    "phase_mode": "unwrapped",
+    "max_env": 1.001829
+  },
+  "notes": [
+    "逐帧 Hilbert 重算（非全窗截取）；边缘 2% 与包络低于 0.05×峰值 的点为空白掩码，不填零。",
+    "瞬时频率保留有符号值；<0 或 >Nyquist 的点计入“异常频带”，不做截断。"
+  ],
+  "quality": {
+    "valid_ratio": 0.0467
+  },
+  "frames": {
+    "mode": "time",
+    "width": 200,
+    "step": 50,
+    "total": 9,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

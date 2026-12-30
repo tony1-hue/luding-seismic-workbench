@@ -1,0 +1,6 @@
+请在当前工作台（http://127.0.0.1:8787，只读属性接口 /api/attr/*）上完成：打开一个有 P 相参考到时的泸定开发窗（真实数据，用 /api/attr/windows 选，例如 row 93/TQU，P=2000），用复地震道方法（method=complex）：
+1) 锁定届时前一帧作参考帧（可用帧 37 [1850,2050)），再逐帧给出到时后四个帧（帧 38、39、40、41，每帧接口调用 /api/attr/compute，params 保持默认 mask_thr=0.05、edge_frac=0.02、smooth_s=0.05、phase_mode=unwrapped）；
+2) 列出参考帧与 4 个当前帧的：帧号、采样范围 [start,end)、status、valid_ratio、masked_samples、edge_samples、median_inst_hz、inst_out_of_band；
+3) 解释哪些点被掩蔽（低包络阈值=峰值×5%、边缘 2%）、为什么这样做，以及逐帧 Hilbert 重算（非全窗截取）的含义；
+4) 最后给出一个可直接打开「该样本 + 复地震道 + 参考帧 + 当前帧 + 差值对比」状态的工作台深链（形如 http://127.0.0.1:8787/#attr=<URL 编码 JSON>，字段格式见技能说明：s/row/ch/m/f/p/cmp/lock），深链里的帧号和参数必须与你的结果一致，并说明浏览器打开后应看到什么。
+只引用接口返回数据；不启动训练、不改阈值/权重/标签、不读取任意文件。

@@ -1,0 +1,36 @@
+{
+ "logs": [
+  {
+   "name": "meta-version",
+   "ok": true,
+   "note": "{\"algo\":\"attr-1.1.0\",\"demo\":\"ec1b2c891d17cfb2\",\"syn\":\"synthetic-v2 · seed=42 · 12 Hz Ricker · P=200/S=400 · 9×9×600 空间网格（错位界面 inline 4–5，t≥350，+5 点）· 7 角度道集 · Q=80 谱对\"}"
+  },
+  {
+   "name": "synth-coherence",
+   "ok": true,
+   "note": "{\"a\":{\"st\":\"ok\",\"il\":5,\"xl\":5,\"center\":[5,5],\"coh\":0.5967,\"slice\":380,\"frame\":[370,391]},\"clicked\":true,\"b\":{\"il\":3,\"xl\":3,\"coh\":1}}"
+  },
+  {
+   "name": "synth-attenuation",
+   "ok": true,
+   "note": "{\"q\":80,\"r2\":1,\"n\":26}"
+  },
+  {
+   "name": "synth-avo",
+   "ok": true,
+   "note": "{\"a\":{\"A\":0.2,\"B\":-0.1,\"n\":7},\"b\":{\"n\":6,\"excl\":[15],\"A\":0.2,\"B\":-0.1,\"st\":\"ok\"}}"
+  },
+  {
+   "name": "synth-deconv-refresh",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"frame\":[0,600],\"frames\":1,\"p200\":{\"sample\":200,\"index_in_frame\":200,\"value\":0.47051},\"p400\":{\"sample\":400,\"index_in_frame\":400,\"value\":-0.2822},\"recon\":0.10597}"
+  },
+  {
+   "name": "html-export",
+   "ok": true,
+   "note": "attr_transform_deconv_synth_Z_f1.html"
+  }
+ ],
+ "errs": []
+}
+[4 "seismic-attr" ready: p1 "泸定 · 震相工作台"]

@@ -1,0 +1,188 @@
+{
+ "logs": [
+  {
+   "name": "real-autocorr",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:seg,line:ac\",\"frame\":[1,117]}"
+  },
+  {
+   "name": "real-spectrum",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:amp,line:psd\",\"frame\":[38,117]}"
+  },
+  {
+   "name": "real-amplitude",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:rms,line:p2p,bars:hist\",\"frame\":[38,117]}"
+  },
+  {
+   "name": "real-complex",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:env,line:phase,line:inst\",\"frame\":[38,117]}"
+  },
+  {
+   "name": "real-snr",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:snr_curve\",\"frame\":[38,113]}"
+  },
+  {
+   "name": "real-resolution",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:lobe,line:seg\",\"frame\":[38,117]}"
+  },
+  {
+   "name": "real-ar",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:pred,line:resid,bars:coef,scatter:poles\",\"frame\":[38,115]}"
+  },
+  {
+   "name": "real-attenuation",
+   "ok": true,
+   "note": "{\"st\":\"insufficient\",\"panels\":\"\",\"frame\":[1,1]}"
+  },
+  {
+   "name": "real-coherence",
+   "ok": true,
+   "note": "{\"st\":\"insufficient\",\"panels\":\"\",\"frame\":[1,1197]}"
+  },
+  {
+   "name": "real-avo",
+   "ok": true,
+   "note": "{\"st\":\"insufficient\",\"panels\":\"\",\"frame\":[1,1]}"
+  },
+  {
+   "name": "real-transform",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"heat:stft,line:spec\",\"frame\":[1,117]}"
+  },
+  {
+   "name": "method-badges-real",
+   "ok": true,
+   "note": "1 自相关分析 · STFT 真实可用 | 2 傅里叶谱与功率谱 · STFT 真实可用 | 3 振幅特征 · STFT 真实可用 | 4 复地震道分析 · STFT 真实可用 | 5 信噪比分析 · STFT 真实可用 | 6 相对分辨率分析 · STFT 真实可用 | 7 自回归分析 · STFT 真实可用 | 8 地层平均吸收衰减 · STFT 真实缺条件 | 9 相干体分析 · STFT 真实缺条件 | 10 AVO 分析 · STFT 真实缺条件 | 11 变换与反演 · STFT 真实可用"
+  },
+  {
+   "name": "source-synthetic",
+   "ok": true,
+   "note": "{\"mid\":\"transform\",\"source\":\"synthetic\",\"status\":\"ok\",\"panels\":\"heat:stft,line:spec\",\"frame\":[1,9],\"start\":0,\"end\":200,\"calc\":31,\"err\":null,\"params\":{\"sub\":\"stft\",\"win\":128,\"step\":32,\"window\":\"hann\",\"fft_len\":256,\"dyn\":60,\"t_sel\":0.5,\"reg\":0.01},\"lock\":false,\"cmp\":\"overlay\",\"cards\":\"y\"}"
+  },
+  {
+   "name": "synth-autocorr",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:seg,line:ac\",\"frame\":[1,9]}"
+  },
+  {
+   "name": "synth-spectrum",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:amp,line:psd\",\"frame\":[1,9]}"
+  },
+  {
+   "name": "synth-amplitude",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:rms,line:p2p,bars:hist\",\"frame\":[1,9]}"
+  },
+  {
+   "name": "synth-complex",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:env,line:phase,line:inst\",\"frame\":[1,9]}"
+  },
+  {
+   "name": "synth-snr",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:snr_curve\",\"frame\":[1,5]}"
+  },
+  {
+   "name": "synth-resolution",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:lobe,line:seg\",\"frame\":[1,9]}"
+  },
+  {
+   "name": "synth-ar",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:pred,line:resid,bars:coef,scatter:poles\",\"frame\":[1,7]}"
+  },
+  {
+   "name": "synth-attenuation",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:spectra,scatter:logratio\",\"frame\":[1,1]}"
+  },
+  {
+   "name": "synth-coherence",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"heat:slice,line:coh_curve,gather:nbr\",\"frame\":[1,117]}"
+  },
+  {
+   "name": "synth-avo",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"heat:gather,scatter:fit\",\"frame\":[1,1]}"
+  },
+  {
+   "name": "synth-transform-stft",
+   "ok": true,
+   "note": "{\"mid\":\"transform\",\"source\":\"synthetic\",\"status\":\"ok\",\"panels\":\"heat:stft,line:spec\",\"frame\":[1,9],\"start\":0,\"end\":200,\"calc\":7,\"err\":null,\"params\":{\"sub\":\"stft\",\"win\":128,\"step\":32,\"window\":\"hann\",\"fft_len\":256,\"dyn\":60,\"t_sel\":0.5,\"reg\":0"
+  },
+  {
+   "name": "synth-transform-deconv",
+   "ok": true,
+   "note": "{\"st\":\"ok\",\"panels\":\"line:recon,line:refl,line:resid,line:wav\",\"params\":{\"sub\":\"deconv\",\"win\":128,\"step\":32,\"window\":\"hann\",\"fft_len\":256,\"dyn\":60,\"t_sel\":0.5,\"reg\":0.01}}"
+  },
+  {
+   "name": "param-change-autocorr",
+   "ok": true,
+   "note": "{\"before\":0.00704,\"after\":{\"p\":0.5,\"half\":0.00704,\"c\":\"miss\"},\"back\":1}"
+  },
+  {
+   "name": "param-change-ar-order",
+   "ok": true,
+   "note": "{\"o\":12,\"m\":0.135153,\"rms\":0.022111,\"pole\":1.13063,\"st\":\"ok\"}"
+  },
+  {
+   "name": "param-change-attenuation-band",
+   "ok": true,
+   "note": "{\"b\":{\"q\":80,\"r2\":1,\"n\":26},\"c\":{\"q\":80,\"r2\":1,\"n\":16,\"st\":\"ok\",\"notes\":\"模型：ln(A远/A近) = c − πΔt·f/Q  ⇒  Q = −πΔt / slope。Δt=0.50 s，R²=1.0000（门槛 0.8）。\"}}"
+  },
+  {
+   "name": "param-change-snr-window",
+   "ok": true,
+   "note": "{\"mode\":\"manual\",\"db\":null,\"st\":\"insufficient\",\"w\":null}"
+  },
+  {
+   "name": "param-scan-autocorr",
+   "ok": true,
+   "note": "{\"r\":{\"vals\":[0.98,0.99,1,1.01,1.02],\"metric\":\"half_lag_s\",\"res\":[[0.98,0.00704],[0.99,0.00704],[1,0.00704],[1.01,0.00704],[1.02,0.00704]]},\"clicked\":5}"
+  },
+  {
+   "name": "frame-flow-real-autocorr",
+   "ok": true,
+   "note": "{\"f0\":37,\"s1\":{\"idx\":38,\"ref\":[1850,2050],\"refRes\":true,\"cmp\":\"overlay\"},\"playTo\":45,\"afterPause\":45,\"pausedStable\":true}"
+  },
+  {
+   "name": "frame-diff-numbers",
+   "ok": true,
+   "note": "{\"a\":{\"f\":37,\"half\":0.35801,\"fwhm\":0.71602,\"ac0\":1},\"b\":{\"f\":49,\"half\":0.21013,\"fwhm\":0.42025}}"
+  },
+  {
+   "name": "channel-switch",
+   "ok": true,
+   "note": "{\"ch\":\"N\",\"st\":\"ok\"}"
+  },
+  {
+   "name": "search-cn",
+   "ok": false,
+   "note": "page.waitForFunction timed out after 20000ms on page p1; last URL was \"http://127.0.0.1:8791/\"; last title was \"泸定 · 震相工作台\"."
+  },
+  {
+   "name": "search-bg-over",
+   "ok": false,
+   "note": "JavaScript evaluation failed at line 0, column 0: TypeError: Cannot read properties of null (reading 'total')\n    at <anonymous>:2:52\n    at __egoPageEvaluate (<anonymous>:2:147)\n    at <anonymous>:3:9; expression: () => ({ total: A.search."
+  },
+  {
+   "name": "exports",
+   "ok": true,
+   "note": "png:timeout csv:timeout html:timeout"
+  }
+ ],
+ "errs": [
+  "Uncaught TypeError: Cannot read properties of undefined (reading 'length')"
+ ]
+}
+[4 "seismic-attr" ready: p1 "泸定 · 震相工作台"]

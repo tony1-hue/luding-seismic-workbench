@@ -1,0 +1,71 @@
+{
+ "logs": [
+  {
+   "name": "meta",
+   "ok": true,
+   "note": "{\"alg\":\"attr-1.2.0\",\"syn\":{\"devSha\":\"1fa2e0f5feaa4457\",\"devBytes\":21210174,\"demoSha\":\"6442ceea5d0a5a75\",\"algo\":\"attr-1.2.0\",\"fs\":100,\"win\":6000},\"mid\":\"autocorr\",\"idx\":650,\"hash\":\"#attr=%7B%22s%22%3A%22r%22%2C%22row%22%3A93%2C%22ch%22%3A%22Z%22%2C%22m%22%3A%22autocorr%22%2C%22f%22%3A37%2C%22p%22%3A%"
+  },
+  {
+   "name": "hover-tip",
+   "ok": true,
+   "note": "{\"hidden\":false,\"text\":\"当前帧波形（去均值前/后） 时间 (s) = 19.4900 s ■ 原始：838.00000 ■ 去均值：178.92000\"}"
+  },
+  {
+   "name": "legend-toggle",
+   "ok": true,
+   "note": "{\"key\":\"seg|去均值\",\"off\":true,\"backOn\":true}"
+  },
+  {
+   "name": "axis-fix",
+   "ok": true,
+   "note": "{\"sameAxis\":true,\"before\":{\"seg\":[-1817.0864,2127.0064],\"ac\":[-0.4090328,1.1043728]},\"resetDiff\":true}"
+  },
+  {
+   "name": "channel-compare",
+   "ok": true,
+   "note": "{\"cmp\":[\"N\",\"E\"],\"N\":\"ok\",\"E\":\"ok\",\"nValid\":0.96,\"curValid\":0.96,\"tableText\":\"指标\\t当前\\t变化 | 指标\\tZ（当前）\\tN\\tE\"}"
+  },
+  {
+   "name": "snr-drag-band",
+   "ok": true,
+   "note": "{\"before\":{\"db\":6.3759,\"sig\":[2000,2100],\"noise\":[1880,1980],\"mode\":\"auto\",\"pr\":4.341},\"mid\":{\"mode\":\"manual\",\"s1\":24.02,\"drag\":true},\"after\":{\"db\":6.0342,\"sig\":[2000,2402],\"mode\":\"manual\",\"pr\":4.0125,\"status\":\"ok\",\"p\":{\"m_sig0\":20,\"m_sig1\":24.02}},\"restored\":\"auto:auto:6.3759\"}"
+  },
+  {
+   "name": "custom-frame",
+   "ok": true,
+   "note": "{\"a\":{\"grid\":{\"w\":300,\"s\":100},\"frames\":58,\"cur\":[3700,4000],\"custom\":{\"width\":300,\"step\":100}},\"b\":{\"grid\":{\"w\":200,\"s\":50},\"frames\":117,\"custom\":null}}"
+  },
+  {
+   "name": "scan-play",
+   "ok": true,
+   "note": "{\"mid\":{\"playing\":true,\"order\":6},\"fin\":{\"playing\":false,\"order\":12,\"vals\":[4,6,8,10,12],\"timer\":false}}"
+  },
+  {
+   "name": "synth-avo",
+   "ok": true,
+   "note": "{\"a\":{\"st\":\"ok\",\"types\":[\"gather:gather\",\"scatter:fit\"],\"pick\":200,\"hl\":0,\"A\":0.2,\"B\":-0.1},\"b\":{\"st\":\"insufficient\",\"n\":3,\"note\":\"角度条件不足（需 ≥4 个不同角度、跨度 ≥10°、范围 0–30°）：有效角度 [0.0, 5.0, 10.0]，剔除 []，范围外 [15.0, 20.0, 25.0, 30.\"}}"
+  },
+  {
+   "name": "synth-attenuation",
+   "ok": true,
+   "note": "{\"a\":{\"st\":\"ok\",\"panels\":[\"line:waves\",\"line:spectra\",\"scatter:logratio\"],\"src\":\"wave\",\"q\":80.2387,\"qt\":80,\"qw\":80.2387,\"diff\":0.23875,\"r2\":1,\"n\":51},\"b\":{\"src\":\"theory\",\"q\":80,\"n\":26,\"panels\":[\"waves\",\"spectra\",\"logratio\"]}}"
+  },
+  {
+   "name": "real-attenuation-insufficient",
+   "ok": true,
+   "note": "insufficient | 真实单台三分量窗不具备本方法所需条件（缺同源可比谱对、传播时差与响应校正）。"
+  },
+  {
+   "name": "url-deeplink",
+   "ok": true,
+   "note": "{\"before\":{\"mid\":\"complex\",\"frame\":38,\"start\":1900,\"end\":2100,\"mask\":0.1,\"ref\":[1850,2050],\"cmp\":\"diff\",\"hash\":366},\"after\":{\"mid\":\"complex\",\"frame\":38,\"start\":1900,\"end\":2100,\"mask\":0.1,\"ref\":[1850,2050],\"refRes\":true,\"cmp\":\"diff\",\"st\":\"ok\"},\"urlLen\":388}"
+  },
+  {
+   "name": "csv-export",
+   "ok": true,
+   "note": "attr_complex_row93_Z_1900_2100.csv"
+  }
+ ],
+ "errs": []
+}
+[5 "seismic-attr2" ready: p1 "泸定 · 震相工作台"]

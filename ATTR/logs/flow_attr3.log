@@ -1,0 +1,121 @@
+{
+ "logs": [
+  {
+   "name": "wave3-channels",
+   "ok": true,
+   "note": "{\"n\":[\"Z\",\"N\",\"E\"],\"sel\":\"Z\"}"
+  },
+  {
+   "name": "wave-interactions",
+   "ok": true,
+   "note": "{\"a\":{\"idx\":35,\"start\":1750,\"end\":1950},\"z\":[1234,3178],\"z2\":null,\"tip\":\"采样 2206 · 22.06 s | P 参考 20.00 s（+2.06 s） · S 参考 31.45 s（-9.39 s） | Z/N/E 幅值范围 -1207.000 ~ -935.000（桶中心 22.05 s）\"}"
+  },
+  {
+   "name": "wheel-zoom",
+   "ok": true,
+   "note": "{\"z\":[441,5241]}"
+  },
+  {
+   "name": "viewport-1280-drawer",
+   "ok": true,
+   "note": "{\"closed\":{\"rightOffsetParent\":false,\"drawerBtn\":true,\"docW\":1280,\"iw\":1280},\"opened\":true,\"big\":{\"docW\":1920,\"iw\":1920}}"
+  },
+  {
+   "name": "shot-real-autocorr",
+   "ok": true,
+   "note": "ok panels=2 frame=38/117"
+  },
+  {
+   "name": "shot-real-spectrum",
+   "ok": true,
+   "note": "ok panels=2 frame=38/117"
+  },
+  {
+   "name": "shot-real-amplitude",
+   "ok": true,
+   "note": "ok panels=3 frame=38/117"
+  },
+  {
+   "name": "shot-real-complex",
+   "ok": true,
+   "note": "ok panels=3 frame=38/117"
+  },
+  {
+   "name": "shot-real-snr",
+   "ok": true,
+   "note": "insufficient panels=1 frame=34/113"
+  },
+  {
+   "name": "shot-real-resolution",
+   "ok": true,
+   "note": "ok panels=2 frame=38/117"
+  },
+  {
+   "name": "shot-real-ar",
+   "ok": true,
+   "note": "ok panels=4 frame=36/115"
+  },
+  {
+   "name": "shot-real-transform",
+   "ok": true,
+   "note": "ok panels=2 frame=38/117"
+  },
+  {
+   "name": "shot-synth-autocorr",
+   "ok": true,
+   "note": "ok panels=2 frame=2/9"
+  },
+  {
+   "name": "shot-synth-spectrum",
+   "ok": true,
+   "note": "ok panels=2 frame=2/9"
+  },
+  {
+   "name": "shot-synth-amplitude",
+   "ok": true,
+   "note": "ok panels=3 frame=2/9"
+  },
+  {
+   "name": "shot-synth-complex",
+   "ok": true,
+   "note": "ok panels=3 frame=2/9"
+  },
+  {
+   "name": "shot-synth-snr",
+   "ok": true,
+   "note": "insufficient panels=1 frame=2/5"
+  },
+  {
+   "name": "shot-synth-resolution",
+   "ok": true,
+   "note": "ok panels=2 frame=2/9"
+  },
+  {
+   "name": "shot-synth-ar",
+   "ok": true,
+   "note": "ok panels=4 frame=2/7"
+  },
+  {
+   "name": "shot-synth-attenuation",
+   "ok": true,
+   "note": "ok panels=2 frame=0/1"
+  },
+  {
+   "name": "shot-synth-coherence",
+   "ok": true,
+   "note": "ok panels=3 frame=62/117"
+  },
+  {
+   "name": "shot-synth-avo",
+   "ok": true,
+   "note": "ok panels=2 frame=0/1"
+  },
+  {
+   "name": "shot-synth-transform",
+   "ok": true,
+   "note": "{\"r\":{\"st\":\"ok\",\"frame\":[0,200],\"peaks\":[[197,-0.33916],[199,0.28438],[196,-0.18452],[193,-0.12485]],\"recon\":0.061943},\"r2\":{\"reg\":0.001,\"recon\":0.061957,\"top\":[[197,-0.73724],[199,0.61071]]}}"
+  }
+ ],
+ "errs": []
+}
+[4 "seismic-attr" ready: p1 "泸定 · 震相工作台"]

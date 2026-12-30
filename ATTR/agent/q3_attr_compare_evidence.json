@@ -1,0 +1,297 @@
+{
+  "capturedAt": "2026-12-30T16:59:38",
+  "service": {
+    "url": "http://127.0.0.1:8787",
+    "healthVersion": "2.2.0",
+    "algorithmVersion": "attr-1.1.0"
+  },
+  "window": {
+    "source": "real",
+    "channel": "Z",
+    "kind": "event",
+    "dataVersion": "1fa2e0f5feaa4457",
+    "event": "SC.202209060037.0001",
+    "row": 93,
+    "S": 3145,
+    "P": 2000,
+    "station": "TQU"
+  },
+  "ar": {
+    "params": {
+      "fit_frac": 0.7,
+      "order": 8,
+      "detrend": true
+    },
+    "results": [
+      {
+        "value": 4,
+        "status": "ok",
+        "metrics": {
+          "n": 200,
+          "order": 4,
+          "rank": 4,
+          "fit_frac": 0.7,
+          "fit_range": [
+            1850,
+            1990
+          ],
+          "val_range": [
+            1990,
+            2050
+          ],
+          "coef": [
+            1.830899,
+            -0.979063,
+            0.263186,
+            -0.11749
+          ],
+          "fit_resid_rms": 11.358238,
+          "val_resid_rms": 28.634218,
+          "max_pole": 0.98648,
+          "stable": true,
+          "rank_ok": true,
+          "warnings": []
+        },
+        "cache": "hit"
+      },
+      {
+        "value": 8,
+        "status": "ok",
+        "metrics": {
+          "n": 200,
+          "order": 8,
+          "rank": 8,
+          "fit_frac": 0.7,
+          "fit_range": [
+            1850,
+            1990
+          ],
+          "val_range": [
+            1990,
+            2050
+          ],
+          "coef": [
+            1.833892,
+            -1.16156,
+            0.662612,
+            -0.764108,
+            0.858823,
+            -0.679292,
+            0.562194,
+            -0.313586
+          ],
+          "fit_resid_rms": 9.92721,
+          "val_resid_rms": 30.330802,
+          "max_pole": 0.98257,
+          "stable": true,
+          "rank_ok": true,
+          "warnings": []
+        },
+        "cache": "hit"
+      },
+      {
+        "value": 12,
+        "status": "ok",
+        "metrics": {
+          "n": 200,
+          "order": 12,
+          "rank": 12,
+          "fit_frac": 0.7,
+          "fit_range": [
+            1850,
+            1990
+          ],
+          "val_range": [
+            1990,
+            2050
+          ],
+          "coef": [
+            2.032323,
+            -1.769627,
+            1.537255,
+            -1.768429,
+            1.872485,
+            -1.658467,
+            1.657337,
+            -1.643029,
+            1.314802,
+            -1.010946,
+            0.788778,
+            -0.353474
+          ],
+          "fit_resid_rms": 8.653496,
+          "val_resid_rms": 25.569605,
+          "max_pole": 0.99097,
+          "stable": true,
+          "rank_ok": true,
+          "warnings": []
+        },
+        "cache": "hit"
+      }
+    ],
+    "frame": [
+      1850,
+      2050
+    ]
+  },
+  "snr": {
+    "params": {
+      "noise_s": 1.0,
+      "sig_s": 1.0,
+      "phase": "P",
+      "gap_s": 0.2,
+      "mode": "auto"
+    },
+    "results": [
+      {
+        "value": 0.5,
+        "status": "ok",
+        "metrics": {
+          "n": 6000,
+          "frame": [
+            1700,
+            2100
+          ],
+          "phase": "P",
+          "sig_s": 0.5,
+          "noise_s": 1.0,
+          "gap_s": 0.2,
+          "snr_db": 6.9456,
+          "mode": "auto",
+          "contaminated": false,
+          "sig_window": [
+            2000,
+            2050
+          ],
+          "noise_window": [
+            1880,
+            1980
+          ],
+          "rms_signal": 1550.167204,
+          "rms_noise": 696.782714
+        },
+        "cache": "hit"
+      },
+      {
+        "value": 1.0,
+        "status": "ok",
+        "metrics": {
+          "n": 6000,
+          "frame": [
+            1700,
+            2100
+          ],
+          "phase": "P",
+          "sig_s": 1.0,
+          "noise_s": 1.0,
+          "gap_s": 0.2,
+          "snr_db": 6.3759,
+          "mode": "auto",
+          "contaminated": false,
+          "sig_window": [
+            2000,
+            2100
+          ],
+          "noise_window": [
+            1880,
+            1980
+          ],
+          "rms_signal": 1451.754525,
+          "rms_noise": 696.782714
+        },
+        "cache": "hit"
+      },
+      {
+        "value": 2.0,
+        "status": "insufficient",
+        "metrics": {
+          "n": 6000,
+          "frame": [
+            1700,
+            2100
+          ],
+          "phase": "P",
+          "sig_s": 2.0,
+          "noise_s": 1.0,
+          "gap_s": 0.2,
+          "snr_db": null,
+          "mode": "auto",
+          "contaminated": false,
+          "sig_window": [
+            2000,
+            2200
+          ],
+          "noise_window": [
+            1880,
+            1980
+          ],
+          "rms_signal": 1116.029135,
+          "rms_noise": 696.782714
+        },
+        "cache": "hit"
+      }
+    ],
+    "frame": [
+      1700,
+      2100
+    ]
+  },
+  "complex": {
+    "current": {
+      "metrics": {
+        "n": 200,
+        "valid_samples": 192,
+        "valid_ratio": 0.96,
+        "masked_samples": 8,
+        "mask_thr": 0.05,
+        "edge_samples": 4,
+        "edge_frac": 0.02,
+        "median_inst_hz": 0.4563,
+        "inst_out_of_band": 31,
+        "smooth_s": 0.05,
+        "phase_mode": "unwrapped",
+        "max_env": 2110.477504
+      },
+      "status": "ok",
+      "frame": [
+        1900,
+        2100
+      ],
+      "notes": [
+        "逐帧 Hilbert 重算（非全窗截取）；边缘 2% 与包络低于 0.05×峰值 的点为空白掩码，不填零。",
+        "瞬时频率保留有符号值；<0 或 >Nyquist 的点计入“异常频带”，不做截断。"
+      ]
+    },
+    "reference": {
+      "metrics": {
+        "n": 200,
+        "valid_samples": 192,
+        "valid_ratio": 0.96,
+        "masked_samples": 8,
+        "mask_thr": 0.05,
+        "edge_samples": 4,
+        "edge_frac": 0.02,
+        "median_inst_hz": 0.4049,
+        "inst_out_of_band": 8,
+        "smooth_s": 0.05,
+        "phase_mode": "unwrapped",
+        "max_env": 4143.477315
+      },
+      "status": "ok",
+      "frame": [
+        1850,
+        2050
+      ],
+      "notes": [
+        "逐帧 Hilbert 重算（非全窗截取）；边缘 2% 与包络低于 0.05×峰值 的点为空白掩码，不填零。",
+        "瞬时频率保留有符号值；<0 或 >Nyquist 的点计入“异常频带”，不做截断。"
+      ]
+    },
+    "params": {
+      "mask_thr": 0.05,
+      "phase_mode": "unwrapped",
+      "smooth_s": 0.05,
+      "edge_frac": 0.02
+    }
+  }
+}

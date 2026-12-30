@@ -1,0 +1,54 @@
+{
+  "name": "ar",
+  "method": "ar",
+  "start": 0,
+  "end": 300,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 300,
+    "order": 8,
+    "rank": 8,
+    "fit_frac": 0.7,
+    "fit_range": [
+      0,
+      210
+    ],
+    "val_range": [
+      210,
+      300
+    ],
+    "coef": [
+      2.014829,
+      -2.452054,
+      1.34069,
+      -0.106651,
+      -0.761498,
+      0.505172,
+      -0.177707,
+      -0.11871
+    ],
+    "fit_resid_rms": 0.025421,
+    "val_resid_rms": 0.019362,
+    "max_pole": 0.9531,
+    "stable": true,
+    "rank_ok": true,
+    "warnings": []
+  },
+  "notes": [
+    "AR(8) 最小二乘：拟合段 [0, 210)，验证段 [210, 300)（时间先后划分，验证样本不参与拟合）。",
+    "拟合残差与留出（验证）残差分别报告；极点模 ≥1 表示不稳定。"
+  ],
+  "quality": {
+    "warnings": []
+  },
+  "frames": {
+    "mode": "time",
+    "width": 300,
+    "step": 50,
+    "total": 7,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

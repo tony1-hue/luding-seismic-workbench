@@ -1,0 +1,7 @@
+Error: A browser permission prompt or device chooser has appeared.
+The user now controls this task space. Wait for the user to handle the prompt.
+Resume only after the user confirms, using takeOverTaskSpace(name).
+    at buildEgoError (file:///C:/Program%20Files/Citro%20Labs/ego%20lite/Application/0.6.6.28/[eval1]:1020:19)
+    at stopForUserControl (file:///C:/Program%20Files/Citro%20Labs/ego%20lite/Application/0.6.6.28/[eval1]:10031:28)
+    at probeUserControlReason (file:///C:/Program%20Files/Citro%20Labs/ego%20lite/Application/0.6.6.28/[eval1]:10009:13)
+ego's nodejs process exited with code 1.

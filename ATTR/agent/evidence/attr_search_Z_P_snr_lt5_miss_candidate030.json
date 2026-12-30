@@ -1,0 +1,212 @@
+{
+  "ok": true,
+  "total": 5,
+  "returned": 5,
+  "hits": [
+    {
+      "row": 2434,
+      "i": 273,
+      "station": "JLO",
+      "event": "SC.202209072038.0001",
+      "kind": "event",
+      "P": 2000,
+      "S": 3111,
+      "channel": "Z",
+      "metrics": {
+        "rms": 160.43155,
+        "peak": 343.0,
+        "dominant_hz": 0.2,
+        "resolution_s": 1.14375,
+        "snr_db": -3.391,
+        "snr_phase": "P",
+        "ar_residual_rms": 10.14071
+      },
+      "threshold": {
+        "weight": "candidate",
+        "thr": 0.3,
+        "tol": 50.0,
+        "hit": false,
+        "P": {
+          "peak": 0.1692,
+          "pos": 5,
+          "ref": 2000
+        },
+        "S": {
+          "peak": 0.2758,
+          "pos": 10,
+          "ref": 3111
+        }
+      }
+    },
+    {
+      "row": 3466,
+      "i": 389,
+      "station": "SMI",
+      "event": "SC.202209082147.0001",
+      "kind": "event",
+      "P": 2000,
+      "S": -1,
+      "channel": "Z",
+      "metrics": {
+        "rms": 276.97786,
+        "peak": 3012.0,
+        "dominant_hz": 3.2833,
+        "resolution_s": 0.04903,
+        "snr_db": -1.526,
+        "snr_phase": "P",
+        "ar_residual_rms": 115.32314
+      },
+      "threshold": {
+        "weight": "candidate",
+        "thr": 0.3,
+        "tol": 50.0,
+        "hit": false,
+        "P": {
+          "peak": 0.8781,
+          "pos": 4152,
+          "ref": 2000
+        },
+        "S": {
+          "peak": 0.7311,
+          "pos": 4258,
+          "ref": -1
+        }
+      }
+    },
+    {
+      "row": 105,
+      "i": 3,
+      "station": "GZA",
+      "event": "SC.202209060046.0001",
+      "kind": "event",
+      "P": 2000,
+      "S": 2489,
+      "channel": "Z",
+      "metrics": {
+        "rms": 459.98076,
+        "peak": 2091.0,
+        "dominant_hz": 0.2167,
+        "resolution_s": 1.09393,
+        "snr_db": -0.719,
+        "snr_phase": "P",
+        "ar_residual_rms": 110.88411
+      },
+      "threshold": {
+        "weight": "candidate",
+        "thr": 0.3,
+        "tol": 50.0,
+        "hit": false,
+        "P": {
+          "peak": 0.171,
+          "pos": 5,
+          "ref": 2000
+        },
+        "S": {
+          "peak": 0.2712,
+          "pos": 10,
+          "ref": 2489
+        }
+      }
+    },
+    {
+      "row": 174,
+      "i": 4,
+      "station": "JLO",
+      "event": "SC.202209060138.0001",
+      "kind": "event",
+      "P": 2000,
+      "S": -1,
+      "channel": "Z",
+      "metrics": {
+        "rms": 1336.27236,
+        "peak": 16146.0,
+        "dominant_hz": 0.2,
+        "resolution_s": 0.03925,
+        "snr_db": 0.571,
+        "snr_phase": "P",
+        "ar_residual_rms": 352.54697
+      },
+      "threshold": {
+        "weight": "candidate",
+        "thr": 0.3,
+        "tol": 50.0,
+        "hit": false,
+        "P": {
+          "peak": 0.6185,
+          "pos": 3920,
+          "ref": 2000
+        },
+        "S": {
+          "peak": 0.7032,
+          "pos": 2819,
+          "ref": -1
+        }
+      }
+    },
+    {
+      "row": 916,
+      "i": 88,
+      "station": "SMI",
+      "event": "SC.202209061410.0001",
+      "kind": "event",
+      "P": 2000,
+      "S": 2602,
+      "channel": "Z",
+      "metrics": {
+        "rms": 360.75179,
+        "peak": 1516.0,
+        "dominant_hz": 0.2333,
+        "resolution_s": 0.05879,
+        "snr_db": 3.944,
+        "snr_phase": "P",
+        "ar_residual_rms": 122.36911
+      },
+      "threshold": {
+        "weight": "candidate",
+        "thr": 0.3,
+        "tol": 50.0,
+        "hit": false,
+        "P": {
+          "peak": 0.7901,
+          "pos": 1222,
+          "ref": 2000
+        },
+        "S": {
+          "peak": 0.7326,
+          "pos": 1323,
+          "ref": 2602
+        }
+      }
+    }
+  ],
+  "conditions": {
+    "phase": "P",
+    "max_db": 5.0,
+    "tol": 50.0,
+    "verdict": "miss",
+    "channel": "Z",
+    "weight": "candidate",
+    "thr": 0.3
+  },
+  "notes": [
+    "max_db=5（来自“低于 5 dB”）",
+    "漏拾 → verdict=miss",
+    "通道 → Z",
+    "phase=P"
+  ],
+  "indexed": 650,
+  "missing_channel": 0,
+  "index": {
+    "built": true,
+    "n": 650,
+    "builtAt": "2026-12-30 16:22:39",
+    "failed": 1,
+    "sources": {
+      "dataset": "official_clean_days.npz dev 650 windows",
+      "channels": "Z,N,E",
+      "trace": "scripts/attributes/attributes.py trace()（默认参数）"
+    },
+    "bytes": 541255
+  },
+  "thresholdsVersion": "2026-12-30T03:00:01+08:00"
+}

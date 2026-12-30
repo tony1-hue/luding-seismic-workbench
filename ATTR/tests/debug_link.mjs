@@ -1,0 +1,12 @@
+const task = await useTaskSpace("seismic-attr2");
+const page = task.page("p1");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+await page.cdp("Emulation.setDeviceMetricsOverride", { width: 1584, height: 990, deviceScaleFactor: 1, mobile: false });
+await page.goto("about:blank"); await sleep(300);
+await page.evaluate(() => { window.__trace = []; });
+const url = "http://127.0.0.1:8787/#attr=" + encodeURIComponent(JSON.stringify({s:"r",row:93,ch:"Z",m:"complex",f:38,p:{mask_thr:0.05,edge_frac:0.02,smooth_s:0.05,phase_mode:"unwrapped"},cmp:"diff",lock:{f:37,frame:[1850,2050]}}));
+await page.goto(url);
+await page.waitForFunction(() => (typeof A !== 'undefined') && A.init && A.res && !A.loading, undefined, { timeout: 30000 });
+await sleep(1200);
+const r = await page.evaluate(() => ({ log: A.log.map((x) => [x.reason, x.mid, x.frame, x.status].join('/')), f: A.frameIdx, cmp: A.compare, hashState: (() => { try { return JSON.parse(decodeURIComponent(/attr=([^&]+)/.exec(location.hash)[1])).f; } catch (e) { return 'ERR ' + e.message; } })(), frames: A.frames.length, initCalls: A._initCalls || null, req: A.reqCount }));
+console.log(JSON.stringify(r));

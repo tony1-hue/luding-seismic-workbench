@@ -1,0 +1,36 @@
+{
+ "logs": [
+  {
+   "name": "slow-out-of-order",
+   "ok": true,
+   "note": "{\"r\":{\"frame\":49,\"start\":2450,\"end\":2650,\"resFrame\":{\"start\":2450,\"end\":2650},\"status\":\"ok\",\"reqCount\":2,\"errs\":[]},\"okResMatches\":true}"
+  },
+  {
+   "name": "offline-recovery",
+   "ok": true,
+   "note": "{\"before\":{\"st\":\"ok\",\"frame\":49,\"start\":2450},\"during\":{\"error\":\"Failed to fetch (simulated offline)\",\"loading\":false,\"oldResStillShown\":{\"start\":2450,\"end\":2650},\"statusEl\":\"计算失败：Failed to fetch (simulated offline)\"},\"after\":{\"st\":\"ok\",\"frame\":57,\"start\":2850,\"resFrame\":{\"start\":2850,\"end\":3050},\"error\":null,\"loading\":false}}"
+  },
+  {
+   "name": "timings",
+   "ok": true,
+   "note": "{\"cold\":{\"ms\":123,\"cache\":\"miss\",\"srvMs\":111},\"warm\":{\"ms\":14,\"cache\":\"hit\",\"srvMs\":4},\"autocorr\":{\"ms\":10,\"srv\":2,\"cache\":\"hit\",\"status\":\"ok\"},\"spectrum\":{\"ms\":92,\"srv\":85,\"cache\":\"miss\",\"status\":\"ok\"},\"complex\":{\"ms\":11,\"srv\":4,\"cache\":\"hit\",\"status\":\"ok\"},\"ar\":{\"ms\":100,\"srv\":92,\"cache\":\"miss\",\"status\":\"ok\"},\"transform\":{\"ms\":112,\"srv\":105,\"cache\":\"miss\",\"status\":\"ok\"}}"
+  },
+  {
+   "name": "playback-long",
+   "ok": true,
+   "note": "{\"t0\":{\"req\":5,\"heap\":15498658,\"frame\":33},\"samples\":[{\"req\":12,\"frame\":41,\"loading\":true,\"heap\":11973793,\"logs\":12},{\"req\":20,\"frame\":49,\"loading\":true,\"heap\":11760079,\"logs\":20},{\"req\":28,\"frame\":57,\"loading\":true,\"heap\":13767864,\"logs\":28},{\"req\":36,\"frame\":65,\"loading\":true,\"heap\":12027254,\"logs\":36},{\"req\":44,\"frame\":73,\"loading\":true,\"heap\":13768510,\"logs\":40},{\"req\":52,\"frame\":81,\"loading\":"
+  },
+  {
+   "name": "prefetch-missing-note",
+   "ok": true,
+   "note": "未实现显式预取：播放按请求返回推进（慢请求期间跳过 tick，不堆积）。记录为剩余项。"
+  },
+  {
+   "name": "other-tabs",
+   "ok": true,
+   "note": "{\"explore\":{\"hidden\":false,\"textLen\":56796,\"errs\":0},\"train\":{\"hidden\":false,\"textLen\":727,\"errs\":0},\"threshold\":{\"hidden\":false,\"textLen\":3861,\"errs\":0},\"env\":{\"hidden\":false,\"textLen\":1280,\"errs\":0},\"accept\":{\"hidden\":false,\"textLen\":2187,\"errs\":0}}"
+  }
+ ],
+ "errs": []
+}
+[5 "seismic-attr2" ready: p1 "泸定 · 震相工作台"]

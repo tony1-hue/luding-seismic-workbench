@@ -1,0 +1,41 @@
+{
+  "name": "avo",
+  "method": "avo",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n_used": 7,
+    "angles_used": [
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0
+    ],
+    "excluded": [],
+    "delta_deg": 30.0,
+    "intercept": 0.2,
+    "gradient": -0.1,
+    "residual_rms": 0.0,
+    "t0": 200,
+    "sample_mode": "point"
+  },
+  "notes": [
+    "二项近似 A+B·sin²θ：截距 0.2000，梯度 -0.1000，残差 RMS 0.00000。",
+    "AVO 需保幅、同反射界面、已校正的叠前角度道集；当前为合成道集（A=0.2, B=−0.1 已知）。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "single",
+    "width": 600,
+    "step": 600,
+    "total": 1,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

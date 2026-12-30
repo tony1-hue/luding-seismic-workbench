@@ -1,0 +1,35 @@
+{
+  "name": "resolution",
+  "method": "resolution",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "frac": 0.5,
+    "half_lag_s": 0.01248,
+    "fwhm_s": 0.02496,
+    "fwhm_samples": 2.496,
+    "left_right_s": [
+      -0.01248,
+      0.01248
+    ],
+    "band": [],
+    "interp": "linear"
+  },
+  "notes": [
+    "对称主瓣半高全宽 FWHM = 2×h（h 由 R(τ)=0.5 的线性插值交点得到）。",
+    "这是相对时间分辨率指标（秒/采样点）；没有独立速度/子波依据时不换算为厚度。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 200,
+    "step": 50,
+    "total": 9,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

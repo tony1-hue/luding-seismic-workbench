@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泸定 · 震相工作台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M2 13h3l2-6 3 11 3-14 3 12 2-3h4"/></svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">泸定 · 震相工作台</div>
+        <div class="brand-sub">PhaseNet / EQTransformer · 泸定迁移</div>
+      </div>
+    </div>
+    <div class="top-center">
+      <label class="sel-wrap"><span>模型</span><select id="modelSelect" aria-label="模型"></select></label>
+      <label class="sel-wrap"><span>权重</span><select id="weightSelect" aria-label="权重"></select></label>
+    </div>
+    <div class="top-right">
+      <span class="conn" id="connPill"><i class="dot"></i><span>连接中…</span><em id="dataAt"></em></span>
+      <div class="menu-wrap">
+        <button class="btn" id="btnMenu" aria-haspopup="menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>导出 <span class="caret">▾</span>
+        </button>
+        <div class="menu" id="exportMenu" role="menu" hidden>
+          <button role="menuitem" data-export="arch">架构图 · SVG</button>
+          <button role="menuitem" data-export="wave">波形与概率 · PNG</button>
+          <button role="menuitem" data-export="thr">阈值分析 · CSV</button>
+          <button role="menuitem" data-export="report">一页验收单 · HTML</button>
+        </div>
+      </div>
+      <button class="btn primary" id="btnFocus">专注展示</button>
+    </div>
+  </header>
+
+  <nav class="tabbar" id="tabbar" role="tablist" aria-label="功能">
+    <button class="tab on" data-tab="explore" role="tab">模型探索</button>
+    <button class="tab" data-tab="train" role="tab">训练中心</button>
+    <button class="tab" data-tab="threshold" role="tab">阈值分析</button>
+    <button class="tab" data-tab="env" role="tab">环境管理</button>
+    <button class="tab" data-tab="accept" role="tab">验收报告</button>
+    <button class="tab" data-tab="attr" role="tab">地震属性</button>
+    <div class="tab-meta" id="tabMeta"></div>
+  </nav>
+
+  <main>
+    <!-- ================= 模型探索 ================= -->
+    <section class="view" id="view-explore">
+      <div class="explore" id="exploreGrid">
+        <aside class="left-col" id="leftCol">
+          <div class="panel model-panel">
+            <div class="panel-head"><div class="panel-title">模型树</div><span class="panel-sub" id="modelCount"></span></div>
+            <div class="panel-body" id="modelTree"></div>
+          </div>
+          <div class="panel sample-panel">
+            <div class="panel-head"><div class="panel-title">样本 · 650 开发窗</div><span class="panel-sub" id="sampleCount"></span></div>
+            <div class="panel-body" id="sampleList"></div>
+          </div>
+        </aside>
+
+        <section class="panel canvas-panel">
+          <div class="panel-head">
+            <div class="panel-title">真实模型结构</div>
+            <span class="tag real" id="archTag">实机 forward hook</span>
+            <span class="panel-sub" id="archSub"></span>
+            <div class="breadcrumb" id="breadcrumb" aria-label="面包屑"></div>
+            <button class="btn small" id="btnReparse" title="重新解析（sjg forward hook 重导）">重新解析</button><button class="btn small" id="btnImport" title="导入本地权重文件：识别 → 加载 → 前向 → 自动生成架构图与特征 → 切换模型">导入权重…</button><input id="fileImport" type="file" accept=".pt,.pth,.ckpt,.h5,.bin,.zip" hidden><span id="importProgress" class="import-prog" hidden></span>
+          </div>
+          <div class="canvas-tools">
+            <label class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              <input id="searchInput" type="search" placeholder="搜索层 / 模块，如 down_branch.1.1" autocomplete="off" aria-label="搜索层">
+            </label>
+            <button class="btn small" id="btnCollapse">全部折叠</button>
+            <button class="btn small" id="btnExpand">展开选中</button>
+            <span class="zoom-group"><button class="zbtn" id="zoomOut" title="缩小" aria-label="缩小">−</button><span class="zoomlbl" id="zoomLbl">100%</span><button class="zbtn" id="zoomIn" title="放大" aria-label="放大">+</button></span>
+            <button class="btn small" id="btnFit">恢复全图</button>
+            <div class="legend">
+              <span><i></i>数据流</span><span><i class="skip"></i>跳连</span><span class="resleg">↻ 残差</span>
+            </div>
+          </div>
+          <div class="canvas-wrap" id="canvasWrap"><div class="canvas" id="canvas"></div></div>
+        </section>
+
+        <aside class="panel inspector" id="inspector">
+          <div class="insp-head" id="inspHead"></div>
+          <div class="insp-body" id="inspBody"></div>
+        </aside>
+
+        <div class="splitter" id="splitter" title="拖动调整波形区高度" role="separator" aria-orientation="horizontal"></div>
+
+        <section class="panel wave-panel">
+          <div class="panel-head">
+            <div class="panel-title">三分量波形 · P/S 概率</div>
+            <span class="panel-sub" id="waveSub"></span>
+            <div class="wave-tools">
+              <span class="wave-legend"><span><i style="background:var(--p)"></i>P</span><span><i style="background:var(--s)"></i>S</span><span><i style="background:var(--d)"></i>D</span><span><i class="dash"></i>人工/参考到时</span></span>
+              <label>阈值 <input id="thrRange" type="range" min="0.05" max="0.95" step="0.05" value="0.30" aria-label="概率阈值"><b class="mono" id="thrVal">0.30</b></label>
+              <label><input id="cmpToggle" type="checkbox" checked> 双权重对照</label>
+              <button class="btn small" id="btnWaveReset" title="复位缩放（或双击波形）">复位</button>
+            </div>
+          </div>
+          <div class="wave-canvas-wrap"><canvas id="waveCanvas" tabindex="0" aria-label="三分量波形与概率曲线，可拖拽框选、滚轮缩放、双击复位、方向键浏览"></canvas><div class="wave-tip" id="waveTip" hidden></div></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================= 训练中心 ================= -->
+    <section class="view" id="view-train" hidden>
+      <div class="subbar">
+        <button class="subtab on" data-sub="config">配置</button>
+        <button class="subtab" data-sub="monitor">监控</button>
+        <button class="subtab" data-sub="history">历史</button>
+        <div class="sub-meta" id="trainMeta"></div>
+      </div>
+      <div class="scroll"><div class="stack" id="trainStack"></div></div>
+    </section>
+
+    <!-- ================= 阈值分析 ================= -->
+    <section class="view" id="view-threshold" hidden>
+      <div class="scroll"><div class="stack" id="thrStack"></div></div>
+    </section>
+
+    <!-- ================= 环境管理 ================= -->
+    <section class="view" id="view-env" hidden>
+      <div class="scroll"><div class="stack" id="envStack"></div></div>
+    </section>
+
+    <!-- ================= 验收报告 ================= -->
+    <section class="view" id="view-accept" hidden>
+      <div class="scroll"><div class="stack" id="acceptStack"></div></div>
+    </section>
+  </main>
+
+
+    <!-- ================= 地震属性 ================= -->
+    <section class="view" id="view-attr" hidden>
+      <div class="attr-wrap">
+        <aside class="attr-left panel">
+          <div class="panel-head"><div class="panel-title">检索与样本</div><button class="btn small" id="attrDrawerBtn" title="窄屏打开/收起参数抽屉">参数</button></div>
+          <div class="panel-body">
+            <div id="attrSourceBtns" class="src-btns"><button class="btn small" data-src="real">真实数据</button><button class="btn small" data-src="synthetic">合成实验</button></div>
+            <div class="hint" id="attrDatasetInfo"></div>
+            <div id="attrSampleNav" class="sample-nav"></div>
+            <div class="attr-sect">样本检索</div>
+            <input id="attrQ" class="win-search" placeholder="如：Z 分量 P 相信噪比低于 5 dB 的漏拾窗" aria-label="检索请求">
+            <div class="win-row"><select id="attrFChannel"><option value="">通道</option><option value="Z">Z</option><option value="N">N</option><option value="E">E</option></select>
+              <select id="attrFPhase"><option value="">相位</option><option value="P">P</option><option value="S">S</option></select>
+              <select id="attrFKind"><option value="">类别</option><option value="event">事件</option><option value="background">背景</option></select></div>
+            <div class="win-row"><select id="attrFVerdict"><option value="">判定</option><option value="hit">命中</option><option value="miss">漏拾</option><option value="bg_over">背景超阈</option><option value="bg_ok">背景未超</option></select>
+              <input id="attrFDb" type="number" step="1" placeholder="最大SNR dB" style="width:86px"><button class="btn small primary" id="attrSearchBtn">检索</button></div>
+            <div id="attrSearchRes" class="as-wrap"><div class="hint">—</div></div>
+            <div class="attr-sect">11 种方法</div>
+            <div id="attrMethods" class="am-list"></div>
+            <div id="attrSubTabs" class="row-actions" hidden></div>
+          </div>
+        </aside>
+        <div class="attr-vsplit" data-side="left" role="separator" aria-orientation="vertical"></div>
+        <section class="attr-center">
+          <div class="attr-head" id="attrHead"></div>
+          <div class="attr-wave panel">
+            <div class="attr-vtools"><span id="attrStatus"></span><span class="spacer"></span>
+              <span class="attr-chlabel">通道</span><span id="attrChannelBtns" class="src-btns"><button class="btn small" data-ch="Z">Z</button><button class="btn small" data-ch="N">N</button><button class="btn small" data-ch="E">E</button></span>
+              <span class="attr-chlabel">对比通道</span><span id="attrCmpChBtns" class="src-btns" title="叠加其它通道（同方法/同窗/同参数，绝对时间对齐）"><button class="btn small" data-ch="Z">Z</button><button class="btn small" data-ch="N">N</button><button class="btn small" data-ch="E">E</button></span>
+              <button class="btn small" id="attrCopyLink" title="复制可恢复当前状态的链接（来源/行/通道/方法/方法参数/帧/参考帧/对比方式）">复制链接</button>
+              <button class="btn small" id="attrFocus" title="专注展示（隐藏次要控件）">专注</button>
+              <button class="btn small" id="attrExp_png" title="导出 PNG（含原波形+结果+参数+帧）">PNG</button><button class="btn small" id="attrExp_csv" title="导出 CSV">CSV</button><button class="btn small" id="attrExp_html" title="导出 HTML 报告">HTML</button>
+            </div>
+            <div class="attr-wave-wrap"><canvas id="attrWave" tabindex="0" aria-label="原始波形：点击跳帧、拖动框选缩放、滚轮缩放、双击复位"></canvas><div id="attrWaveTip" class="wave-tip" hidden></div></div>
+          </div>
+          <div class="attr-main panel"><canvas id="attrChart"></canvas><div id="attrChartTip" class="chart-tip" hidden></div></div>
+          <div class="panel attr-framebar" id="attrFrameBar"></div>
+        </section>
+        <div class="attr-vsplit" data-side="right" role="separator" aria-orientation="vertical"></div>
+        <aside class="attr-right panel"><div class="panel-head"><div class="panel-title">参数与解读</div></div><div class="panel-body" id="attrParams"></div></aside>
+      </div>
+    </section>
+
+  <div class="focus-bar" id="focusBar" hidden>
+    <span class="focus-title">专注展示</span><span class="panel-sub" id="focusSub"></span>
+    <button class="btn small" id="btnExitFocus">退出专注 (Esc)</button>
+  </div>
+</div>
+
+<div id="loading">
+  <div class="loader">
+    <h3>正在载入真实模型导出数据</h3>
+    <p id="loadingText">读取 manifest…</p>
+    <div class="bar"><i id="loadingBar"></i></div>
+  </div>
+</div>
+
+<div id="errorBox" hidden>
+  <h3>数据加载失败</h3>
+  <div id="errorMsg" class="hint"></div>
+  <pre id="errorDetail"></pre>
+  <div class="row-actions"><button class="btn primary" id="btnRetry">重试</button><button class="btn" id="btnErrClose">关闭</button></div>
+</div>
+
+<div id="jobBar" hidden><div class="job-inner"><span id="jobText"></span><div class="bar"><i id="jobBarFill"></i></div><button class="btn small" id="jobHide">收起</button></div></div>
+<div id="confirmModal" class="modal" hidden>
+  <div class="modal-card">
+    <div class="modal-head"><span class="modal-title">提交确认 · 核对配置摘要</span><button class="btn small" id="confirmClose">关闭</button></div>
+    <div id="confirmBody" class="modal-body"></div>
+  </div>
+</div>
+<div id="toasts"></div>
+<script src="app.js"></script>
+<script src="app_v3.js"></script>
+<script src="app_attr.js"></script>
+</body>
+</html>

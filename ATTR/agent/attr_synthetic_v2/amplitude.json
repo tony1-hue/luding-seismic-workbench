@@ -1,0 +1,44 @@
+{
+  "name": "amplitude",
+  "method": "amplitude",
+  "start": 0,
+  "end": 600,
+  "params": {},
+  "status": "ok",
+  "metrics": {
+    "n": 600,
+    "rms": 0.075599,
+    "peak_abs": 1.001819,
+    "peak_sample": 200,
+    "peak_pos": {
+      "value": 1.001819,
+      "sample": 200
+    },
+    "peak_neg": {
+      "value": -0.600767,
+      "sample": 400
+    },
+    "peak_to_peak": 1.602586,
+    "energy": 3.4291,
+    "p5": -0.00876,
+    "p50": -0.0001,
+    "p_hi": 0.00976,
+    "p_hi_label": 95,
+    "baseline": "mean",
+    "win_s": 0.5
+  },
+  "notes": [
+    "能量 = Σy²（幅度²·样本数），单位随输入；RMS 单位同输入幅度。",
+    "峰值/峰峰值/RMS 随帧变化；若输入为数据集归一化值，跨窗绝对幅度比较需同标定（本数据已注明归一化）。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 200,
+    "step": 50,
+    "total": 9,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

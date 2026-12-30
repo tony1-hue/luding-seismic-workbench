@@ -1,0 +1,42 @@
+{
+  "name": "transform_stft",
+  "method": "transform",
+  "start": 0,
+  "end": 400,
+  "params": {
+    "sub": "stft"
+  },
+  "status": "ok",
+  "metrics": {
+    "n": 400,
+    "sub": "stft",
+    "win_samples": 128,
+    "step_samples": 32,
+    "overlap_pct": 75.0,
+    "window": "hann",
+    "fft_len": 256,
+    "df_hz": 0.3906,
+    "dt_s": 0.32,
+    "n_time": 9,
+    "n_freq": 129,
+    "dominant_hz": 12.109,
+    "t_sel": 1.92,
+    "t_sel_index": 4,
+    "dyn_db": 60.0,
+    "time_pad": "boundary=None, padded=False（不补零，时间中心=窗中心）"
+  },
+  "notes": [
+    "STFT 仅对当前帧计算；时间轴为帧内绝对时间，网格对应窗中心。",
+    "低于动态范围下限的点留空（null），不画成噪声底。"
+  ],
+  "quality": {},
+  "frames": {
+    "mode": "time",
+    "width": 400,
+    "step": 50,
+    "total": 5,
+    "length": 600
+  },
+  "dataVersion": "ec1b2c891d17cfb2",
+  "algorithmVersion": "attr-1.1.0"
+}

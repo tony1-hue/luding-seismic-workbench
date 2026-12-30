@@ -1,0 +1,824 @@
+{
+ "real": {
+  "autocorr": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 200,
+    "energy": 134820902.72,
+    "ac0": 1.0,
+    "half_lag_s": 0.35801,
+    "fwhm_s": 0.71602,
+    "sidelobe": {
+     "lag_s": 0.38,
+     "value": 0.46236
+    },
+    "max_lag_used_s": 1.0,
+    "detrend": true
+   },
+   "notes": [
+    "归一化：R(0)=1（能量归一化）。最大显示延迟只裁图，不改变相关计算。",
+    "当前帧 [1850, 2050) 共 200 点。"
+   ],
+   "panels": 2
+  },
+  "spectrum": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 200,
+    "window": "hann",
+    "dominant_hz": 0.5,
+    "peak_amp": 772.900472,
+    "band_lo": 2.0,
+    "band_hi": 20.0,
+    "band_amp_energy": 4202.458431,
+    "band_psd_power": 1743.914825,
+    "psd_integral": 94568.185678,
+    "df_spec_hz": 0.5,
+    "df_welch_hz": 0.7812,
+    "df_fft_hz": 0.1953,
+    "nyquist_hz": 50.0,
+    "band_energy": 1743.914825
+   },
+   "notes": [
+    "幅值谱为单边谱：除 DC 与 Nyquist 外 ×2，并除以窗系数之和（相干增益校正）。",
+    "零填充只加密频率网格（Δf_fft=0.1953 Hz）；真实分辨率由分段长度决定（Δf_welch=0.7812 Hz）。"
+   ],
+   "panels": 2
+  },
+  "amplitude": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 200,
+    "rms": 821.03868,
+    "peak_abs": 1545.08,
+    "peak_sample": 1850,
+    "peak_pos": {
+     "value": 1195.92,
+     "sample": 2013
+    },
+    "peak_neg": {
+     "value": -1545.08,
+     "sample": 1850
+    },
+    "peak_to_peak": 2741.0,
+    "energy": 134820902.72,
+    "p5": -1376.48,
+    "p50": 190.92,
+    "p_hi": 1054.27,
+    "p_hi_label": 95,
+    "baseline": "mean",
+    "win_s": 0.5
+   },
+   "notes": [
+    "能量 = Σy²（幅度²·样本数），单位随输入；RMS 单位同输入幅度。",
+    "峰值/峰峰值/RMS 随帧变化；若输入为数据集归一化值，跨窗绝对幅度比较需同标定（本数据已注明归一化）。"
+   ],
+   "panels": 3
+  },
+  "complex": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 200,
+    "valid_samples": 192,
+    "valid_ratio": 0.96,
+    "masked_samples": 8,
+    "mask_thr": 0.05,
+    "edge_samples": 4,
+    "edge_frac": 0.02,
+    "median_inst_hz": 0.4049,
+    "inst_out_of_band": 8,
+    "smooth_s": 0.05,
+    "phase_mode": "unwrapped",
+    "max_env": 4143.477315
+   },
+   "notes": [
+    "逐帧 Hilbert 重算（非全窗截取）；边缘 2% 与包络低于 0.05×峰值 的点为空白掩码，不填零。",
+    "瞬时频率保留有符号值；<0 或 >Nyquist 的点计入“异常频带”，不做截断。"
+   ],
+   "panels": 3
+  },
+  "snr": {
+   "frame": [
+    1700,
+    2100
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 6000,
+    "frame": [
+     1700,
+     2100
+    ],
+    "phase": "P",
+    "sig_s": 1.0,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "snr_db": 6.3759,
+    "mode": "auto",
+    "contaminated": false,
+    "sig_window": [
+     2000,
+     2100
+    ],
+    "noise_window": [
+     1880,
+     1980
+    ],
+    "rms_signal": 1451.754525,
+    "rms_noise": 696.782714,
+    "power_ratio": 4.341
+   },
+   "notes": [
+    "定义：SNR = 20·log10(RMS信号 / RMS噪声)，两窗分别按各自实际样本数求 RMS；功率比 = (RMSs/RMSn)²。",
+    "信号窗=[到时, 到时+1.00 s)，噪声窗=[到时-0.20 s-1.00 s, 到时-0.20 s)。"
+   ],
+   "panels": 1
+  },
+  "resolution": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 200,
+    "frac": 0.5,
+    "half_lag_s": 0.35801,
+    "fwhm_s": 0.71602,
+    "fwhm_samples": 71.602,
+    "left_right_s": [
+     -0.35801,
+     0.35801
+    ],
+    "band": [],
+    "interp": "linear"
+   },
+   "notes": [
+    "对称主瓣半高全宽 FWHM = 2×h（h 由 R(τ)=0.5 的线性插值交点得到）。",
+    "这是相对时间分辨率指标（秒/采样点）；没有独立速度/子波依据时不换算为厚度。"
+   ],
+   "panels": 2
+  },
+  "ar": {
+   "frame": [
+    1750,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 300,
+    "order": 8,
+    "rank": 8,
+    "fit_frac": 0.7,
+    "fit_range": [
+     1750,
+     1960
+    ],
+    "val_range": [
+     1960,
+     2050
+    ],
+    "coef": [
+     1.960502,
+     -1.309716,
+     0.71908,
+     -0.9557,
+     1.071408,
+     -0.836746,
+     0.688472,
+     -0.337983
+    ],
+    "fit_resid_rms": 10.683931,
+    "val_resid_rms": 21.797248,
+    "max_pole": 0.9942,
+    "stable": true,
+    "rank_ok": true,
+    "warnings": []
+   },
+   "notes": [
+    "AR(8) 最小二乘：拟合段 [1750, 1960)，验证段 [1960, 2050)（时间先后划分，验证样本不参与拟合）。",
+    "拟合残差与留出（验证）残差分别报告；极点模 ≥1 表示不稳定。"
+   ],
+   "panels": 4
+  },
+  "transform": {
+   "frame": [
+    1650,
+    2050
+   ],
+   "status": "ok",
+   "metrics": {
+    "n": 400,
+    "sub": "stft",
+    "win_samples": 128,
+    "step_samples": 32,
+    "overlap_pct": 75.0,
+    "window": "hann",
+    "fft_len": 256,
+    "df_hz": 0.3906,
+    "dt_s": 0.32,
+    "n_time": 9,
+    "n_freq": 129,
+    "dominant_hz": 0.0,
+    "t_sel": 18.42,
+    "t_sel_index": 4,
+    "dyn_db": 60.0,
+    "time_pad": "boundary=None, padded=False（不补零，时间中心=窗中心）"
+   },
+   "notes": [
+    "STFT 仅对当前帧计算；时间轴为帧内绝对时间，网格对应窗中心。",
+    "低于动态范围下限的点留空（null），不画成噪声底。"
+   ],
+   "panels": 2
+  },
+  "attenuation": {
+   "frame": [
+    1850,
+    2050
+   ],
+   "status": "insufficient",
+   "metrics": {},
+   "notes": [
+    "真实单台三分量窗不具备本方法所需条件（缺同源可比谱对、传播时差与响应校正）。",
+    "可在“来源”切换到合成实验查看完整流程；合成结果单独标注，不用于真实数据结论。"
+   ],
+   "panels": 0
+  },
+  "coherence": {
+   "frame": [
+    1850,
+    1866
+   ],
+   "status": "insufficient",
+   "metrics": {},
+   "notes": [
+    "真实单台三分量窗不具备本方法所需条件（缺有空间几何且已对齐的三维道集（当前为单台 ZNE 记录））。",
+    "可在“来源”切换到合成实验查看完整流程；合成结果单独标注，不用于真实数据结论。"
+   ],
+   "panels": 0
+  },
+  "avo": {
+   "frame": [
+    0,
+    6000
+   ],
+   "status": "insufficient",
+   "metrics": {},
+   "notes": [
+    "真实单台三分量窗不具备本方法所需条件（缺保幅叠前角度道集（当前为三分量台站数据））。",
+    "可在“来源”切换到合成实验查看完整流程；合成结果单独标注，不用于真实数据结论。"
+   ],
+   "panels": 0
+  },
+  "deconv": {
+   "frame": [
+    1650,
+    2050
+   ],
+   "status": "insufficient",
+   "notes": [
+    "真实数据缺已核准子波（未登记子波文件）：仅提供 STFT。",
+    "可在“来源”切换合成实验（12 Hz Ricker 子波已知）查看反褶积全流程。"
+   ]
+  }
+ },
+ "synth": {
+  "autocorr": {
+   "status": "ok",
+   "metrics": {
+    "ac0": 1.0,
+    "half_lag_s": 0.01248,
+    "fwhm_s": 0.02496,
+    "energy": 3.4291
+   }
+  },
+  "spectrum": {
+   "status": "ok",
+   "metrics": {
+    "dominant_hz": 12.3333
+   }
+  },
+  "amplitude": {
+   "status": "ok",
+   "metrics": {
+    "rms": 0.075599,
+    "peak_to_peak": 1.602586,
+    "energy": 3.4291
+   }
+  },
+  "complex": {
+   "status": "ok",
+   "metrics": {
+    "valid_ratio": 0.0467,
+    "median_inst_hz": 10.6655
+   }
+  },
+  "snr": {
+   "status": "ok",
+   "metrics": {
+    "snr_db": 29.0567
+   }
+  },
+  "resolution": {
+   "status": "ok",
+   "metrics": {
+    "half_lag_s": 0.01248,
+    "fwhm_s": 0.02496
+   }
+  },
+  "ar": {
+   "status": "ok",
+   "metrics": {
+    "order": 8,
+    "fit_resid_rms": 0.023531,
+    "val_resid_rms": 0.015631,
+    "max_pole": 0.91128
+   }
+  },
+  "attenuation": {
+   "status": "ok",
+   "metrics": {
+    "q": 80.2387,
+    "r2": 1.0,
+    "n_valid": 51,
+    "intercept": -0.000759
+   }
+  },
+  "coherence": {
+   "status": "ok",
+   "metrics": {
+    "coh_center": 1.0,
+    "coh_mean": 1.0
+   }
+  },
+  "avo": {
+   "status": "ok",
+   "metrics": {
+    "intercept": 0.2,
+    "gradient": -0.1,
+    "n_used": 7
+   }
+  },
+  "stft": {
+   "status": "ok",
+   "dominant_hz": 12.5,
+   "n_time": 15,
+   "df_hz": 0.3906
+  },
+  "deconv": {
+   "status": "ok",
+   "frame": [
+    0,
+    600
+   ],
+   "peaks": [
+    {
+     "sample": 200,
+     "index_in_frame": 200,
+     "value": 0.47051
+    },
+    {
+     "sample": 400,
+     "index_in_frame": 400,
+     "value": -0.2822
+    }
+   ],
+   "recon_err_rms": 0.10597
+  },
+  "coherence_il5": {
+   "coh_center": 0.1891,
+   "center_sample": 390.0
+  },
+  "coherence_il3": {
+   "coh_center": 1.0
+  }
+ },
+ "param": {
+  "autocorr.max_lag_s": {
+   "base": {
+    "half_lag_s": 0.35801,
+    "fwhm_s": 0.71602,
+    "ac0": 1.0
+   },
+   "changed": {
+    "half_lag_s": 0.35801,
+    "fwhm_s": 0.71602,
+    "ac0": 1.0
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "max_lag_s": 1.0,
+    "detrend": true
+   },
+   "params1": {
+    "max_lag_s": 0.5,
+    "detrend": true
+   }
+  },
+  "spectrum.window": {
+   "base": {
+    "dominant_hz": 0.5,
+    "peak_amp": 772.900472,
+    "df_welch_hz": 0.7812
+   },
+   "changed": {
+    "dominant_hz": 0.5,
+    "peak_amp": 976.061615,
+    "df_welch_hz": 0.7812
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "window": "hann",
+    "seg_len": 128,
+    "overlap": 50.0,
+    "fft_len": 512,
+    "band_lo": 2.0,
+    "band_hi": 20.0,
+    "scale": "linear"
+   },
+   "params1": {
+    "window": "boxcar",
+    "seg_len": 128,
+    "overlap": 50.0,
+    "fft_len": 512,
+    "band_lo": 2.0,
+    "band_hi": 20.0,
+    "scale": "linear"
+   }
+  },
+  "amplitude.win_s": {
+   "base": {
+    "rms": 821.03868,
+    "peak_abs": 1545.08,
+    "energy": 134820902.72,
+    "peak_to_peak": 2741.0
+   },
+   "changed": {
+    "rms": 821.03868,
+    "peak_abs": 1545.08,
+    "energy": 134820902.72,
+    "peak_to_peak": 2741.0
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "win_s": 0.5,
+    "step_s": 0.1,
+    "baseline": "mean",
+    "percentile": 95.0
+   },
+   "params1": {
+    "win_s": 1.0,
+    "step_s": 0.1,
+    "baseline": "mean",
+    "percentile": 95.0
+   }
+  },
+  "complex.mask_thr": {
+   "base": {
+    "valid_ratio": 0.96,
+    "valid_samples": 192,
+    "median_inst_hz": 0.4049,
+    "inst_out_of_band": 8
+   },
+   "changed": {
+    "valid_ratio": 0.49,
+    "valid_samples": 98,
+    "median_inst_hz": 0.501,
+    "inst_out_of_band": 8
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "mask_thr": 0.05,
+    "edge_frac": 0.02,
+    "smooth_s": 0.05,
+    "phase_mode": "unwrapped"
+   },
+   "params1": {
+    "mask_thr": 0.2,
+    "edge_frac": 0.02,
+    "smooth_s": 0.05,
+    "phase_mode": "unwrapped"
+   }
+  },
+  "snr.sig_s": {
+   "base": {
+    "snr_db": 6.3759,
+    "rms_signal": 1451.754525,
+    "rms_noise": 696.782714,
+    "sig_window": [
+     2000,
+     2100
+    ]
+   },
+   "changed": {
+    "snr_db": 6.9456,
+    "rms_signal": 1550.167204,
+    "rms_noise": 696.782714,
+    "sig_window": [
+     2000,
+     2050
+    ]
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "phase": "P",
+    "sig_s": 1.0,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "mode": "auto",
+    "m_sig0": 20.0,
+    "m_sig1": 21.0,
+    "m_noise0": 18.8,
+    "m_noise1": 19.8
+   },
+   "params1": {
+    "phase": "P",
+    "sig_s": 0.5,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "mode": "auto",
+    "m_sig0": 20.0,
+    "m_sig1": 21.0,
+    "m_noise0": 18.8,
+    "m_noise1": 19.8
+   }
+  },
+  "snr.phase_S": {
+   "base": {
+    "snr_db": null,
+    "phase": "P",
+    "contaminated": false,
+    "sig_window": [
+     2000,
+     2100
+    ]
+   },
+   "changed": {
+    "snr_db": 4.1919,
+    "phase": "S",
+    "contaminated": false,
+    "sig_window": [
+     3145,
+     3245
+    ]
+   },
+   "status0": "insufficient",
+   "status1": "ok",
+   "params0": {
+    "phase": "P",
+    "sig_s": 1.0,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "mode": "auto",
+    "m_sig0": 20.0,
+    "m_sig1": 21.0,
+    "m_noise0": 18.8,
+    "m_noise1": 19.8
+   },
+   "params1": {
+    "phase": "S",
+    "sig_s": 1.0,
+    "noise_s": 1.0,
+    "gap_s": 0.2,
+    "mode": "auto",
+    "m_sig0": 20.0,
+    "m_sig1": 21.0,
+    "m_noise0": 18.8,
+    "m_noise1": 19.8
+   }
+  },
+  "resolution.frac": {
+   "base": {
+    "half_lag_s": 0.35801,
+    "fwhm_s": 0.71602,
+    "frac": 0.5
+   },
+   "changed": {
+    "half_lag_s": 0.4822,
+    "fwhm_s": 0.9644,
+    "frac": 0.3
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "frac": 0.5,
+    "band_lo": 0.0,
+    "band_hi": 0.0
+   },
+   "params1": {
+    "frac": 0.3,
+    "band_lo": 0.0,
+    "band_hi": 0.0
+   }
+  },
+  "ar.order": {
+   "base": {
+    "order": 8,
+    "fit_resid_rms": 10.683931,
+    "val_resid_rms": 21.797248,
+    "max_pole": 0.9942,
+    "rank": 8
+   },
+   "changed": {
+    "order": 12,
+    "fit_resid_rms": 9.33979,
+    "val_resid_rms": 21.246829,
+    "max_pole": 0.99145,
+    "rank": 12
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "order": 8,
+    "fit_frac": 0.7,
+    "detrend": true
+   },
+   "params1": {
+    "order": 12,
+    "fit_frac": 0.7,
+    "detrend": true
+   }
+  },
+  "coherence.width": {
+   "base": {
+    "coh_center": 0.1891,
+    "width": 21,
+    "n_time": 580
+   },
+   "changed": {
+    "coh_center": 0.4095,
+    "width": 31,
+    "n_time": 570
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "width": 21,
+    "il": 5,
+    "xl": 5
+   },
+   "params1": {
+    "width": 31,
+    "il": 5,
+    "xl": 5
+   }
+  },
+  "avo.exclude": {
+   "base": {
+    "intercept": 0.2,
+    "gradient": -0.1,
+    "n_used": 7,
+    "excluded": []
+   },
+   "changed": {
+    "intercept": 0.2,
+    "gradient": -0.1,
+    "n_used": 6,
+    "excluded": [
+     15.0
+    ]
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "t0": 200,
+    "sample_mode": "point",
+    "ang_lo": 0.0,
+    "ang_hi": 30.0,
+    "exclude": -1
+   },
+   "params1": {
+    "t0": 200,
+    "sample_mode": "point",
+    "ang_lo": 0.0,
+    "ang_hi": 30.0,
+    "exclude": 15
+   }
+  },
+  "attenuation.band_hi": {
+   "base": {
+    "q": 80.2387,
+    "r2": 1.0,
+    "n_valid": 51,
+    "band": [
+     5.0,
+     30.0
+    ]
+   },
+   "changed": {
+    "q": 80.3088,
+    "r2": 1.0,
+    "n_valid": 31,
+    "band": [
+     5.0,
+     20.0
+    ]
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "src": "wave",
+    "band_lo": 5.0,
+    "band_hi": 30.0,
+    "delta_t": 0.5,
+    "r2_min": 0.8
+   },
+   "params1": {
+    "src": "wave",
+    "band_lo": 5.0,
+    "band_hi": 20.0,
+    "delta_t": 0.5,
+    "r2_min": 0.8
+   }
+  },
+  "stft.win": {
+   "base": {
+    "win_samples": 128,
+    "df_hz": 0.3906,
+    "n_time": 9,
+    "dominant_hz": 12.109
+   },
+   "changed": {
+    "win_samples": 64,
+    "df_hz": 0.3906,
+    "n_time": 11,
+    "dominant_hz": 12.109
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "sub": "stft",
+    "win": 128,
+    "step": 32,
+    "window": "hann",
+    "fft_len": 256,
+    "dyn": 60,
+    "t_sel": 0.5,
+    "reg": 0.01
+   },
+   "params1": {
+    "sub": "stft",
+    "win": 64,
+    "step": 32,
+    "window": "hann",
+    "fft_len": 256,
+    "dyn": 60,
+    "t_sel": 0.5,
+    "reg": 0.01
+   }
+  },
+  "deconv.reg": {
+   "base": {
+    "reg": 0.01,
+    "recon_err_rms": 0.10597
+   },
+   "changed": {
+    "reg": 0.001,
+    "recon_err_rms": 0.106974
+   },
+   "status0": "ok",
+   "status1": "ok",
+   "params0": {
+    "sub": "deconv",
+    "win": 128,
+    "step": 32,
+    "window": "hann",
+    "fft_len": 256,
+    "dyn": 60,
+    "t_sel": 0.5,
+    "reg": 0.01
+   },
+   "params1": {
+    "sub": "deconv",
+    "win": 128,
+    "step": 32,
+    "window": "hann",
+    "fft_len": 256,
+    "dyn": 60,
+    "t_sel": 0.5,
+    "reg": 0.001
+   }
+  }
+ }
+}

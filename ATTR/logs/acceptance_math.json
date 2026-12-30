@@ -1,0 +1,113 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "name": "650 windows unique rows",
+   "ok": true,
+   "info": "650"
+  },
+  {
+   "name": "1950 records: 1949 ok, 1 failed",
+   "ok": true,
+   "info": "{'ok': 1949, 'errors': [(1523, 'DFU', 'N')]}"
+  },
+  {
+   "name": "dev shape 650x3x6000 finite",
+   "ok": true,
+   "info": "(650, 3, 6000)"
+  },
+  {
+   "name": "10 windows independent RMS/peak recompute",
+   "ok": true,
+   "info": "{'checked_records': 30, 'ok': 30, 'bad': []}"
+  },
+  {
+   "name": "regression candidate@0.30 = P396/423 S343/359 bg6/182",
+   "ok": true,
+   "info": "[396, 423, 343, 359, 6, 182]"
+  },
+  {
+   "name": "regression candidate@0.50 = P396/423 S343/359 bg3/182",
+   "ok": true,
+   "info": "[396, 423, 343, 359, 3, 182]"
+  },
+  {
+   "name": "hann amplitude of 10Hz amp=2 sine ≈ 2",
+   "ok": true,
+   "info": "1.999999999999999"
+  },
+  {
+   "name": "welch PSD integral ≈ 2",
+   "ok": true,
+   "info": "2.0003372379281488"
+  },
+  {
+   "name": "equal-window SNR = 0 dB",
+   "ok": true,
+   "info": "0.0"
+  },
+  {
+   "name": "doubled signal → +6.0206 dB",
+   "ok": true,
+   "info": "(6.0206, np.float64(6.020599913279624))"
+  },
+  {
+   "name": "synthetic attenuation (wave-extracted) Q≈80, theory Q=80, R²=1",
+   "ok": true,
+   "info": "{'q_wave': 80.2387, 'q_theory': 80.0, 'diff': 0.23875, 'r2': 1.0, 'n': 51}"
+  },
+  {
+   "name": "attenuation theory source returns Q=80 exactly",
+   "ok": true,
+   "info": "80.0"
+  },
+  {
+   "name": "synthetic AVO intercept 0.2 gradient -0.1",
+   "ok": true,
+   "info": "{'n_used': 7, 'angles_used': [0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0], 'amplitudes_used': [0.2, 0.19924, 0.196985, 0.193301, 0.188302, 0.182139, 0.175], 'excluded': [], 'out_of_range': [], 'ang_lo': 0.0, 'ang_hi': 30.0, 'delta_deg': 30.0, 'intercept': 0.2, 'gradient': -0.1, 'residual_rms': 0.0, 't0'"
+  },
+  {
+   "name": "AVO angle range 0-10° -> insufficient (needs >=4 angles/span>=10)",
+   "ok": true,
+   "info": "[0.0, 5.0, 10.0]"
+  },
+  {
+   "name": "coherence: coherent zone ≈1, misaligned zone lower",
+   "ok": true,
+   "info": "{'coh0': 1.0, 'coh1': 0.1891}"
+  },
+  {
+   "name": "deconvolution peaks at 200 and 400",
+   "ok": true,
+   "info": "[{'sample': 200, 'index_in_frame': 200, 'value': 0.47051}, {'sample': 400, 'index_in_frame': 400, 'value': -0.2822}, {'sample': 201, 'index_in_frame': 201, 'value': 0.25877}]"
+  },
+  {
+   "name": "frames: 117, first [0,200), last [5800,6000)",
+   "ok": true,
+   "info": "[(0, 200), (5800, 6000)]"
+  },
+  {
+   "name": "tail frame for [100,573) = [400,573)",
+   "ok": true,
+   "info": "(400, 573)"
+  },
+  {
+   "name": "verify.py PASS (11 methods + invalid inputs + scan/search/frame)",
+   "ok": true,
+   "info": ""
+  }
+ ],
+ "coverage": {
+  "windows": 650,
+  "records": 1950,
+  "ok": 1949,
+  "failed": [
+   [
+    1523,
+    "DFU",
+    "N"
+   ]
+  ],
+  "failed_message": "常量道，无有效波动"
+ }
+}
